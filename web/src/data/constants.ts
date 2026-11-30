@@ -54,7 +54,7 @@ export const CRISIS_PINS = [
     smsDisplay: "988",
     crisis: true,
     compact: true,
-    lastVerified: "2026-11-12",
+    lastVerified: "2026-11-30",
   },
   {
     id: "teen-lifeline",
@@ -73,7 +73,7 @@ export const CRISIS_PINS = [
     smsDisplay: "602-248-8336",
     crisis: true,
     compact: false,
-    lastVerified: "2026-11-12",
+    lastVerified: "2026-11-30",
   },
   {
     id: "crisis-text",
@@ -90,7 +90,7 @@ export const CRISIS_PINS = [
     smsBody_es: "HOLA",
     crisis: true,
     compact: false,
-    lastVerified: "2026-11-12",
+    lastVerified: "2026-11-30",
   },
   {
     id: "dcs",
@@ -118,7 +118,7 @@ export const CRISIS_PINS = [
     url: "https://alwaysaz.org/",
     crisis: false,
     compact: false,
-    lastVerified: "2026-11-02",
+    lastVerified: "2026-11-30",
   },
 ] as const;
 
