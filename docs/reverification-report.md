@@ -1,323 +1,89 @@
 # Content Re-verification Report
 
-> **Generated:** 2026-11-09  
+> **Generated:** 2026-12-21  
 > **Mode:** Applied  
-> **Total entries checked:** 31
+> **Stale entries checked:** 45
 
----
+This is an automated check. It loads each entry's web page and looks for the phone number we have stored. Nobody called any number. The script never changes a phone number, and it only updates `lastVerified` for entries in the "Confirmed" section below.
 
 ## Summary
 
-| Metric | Count |
+| Result | Count |
 |:---|:---|
-| ✅ Verified / Auto-corrected | 0 |
-| ❌ Needs manual review | 31 |
+| Confirmed (`lastVerified` updated) | 29 |
+| Needs human review: possible phone number change | 1 |
+| Not confirmed (`lastVerified` left unchanged) | 15 |
+| URL redirects auto-corrected | 0 |
+| URL redirects needing human review | 0 |
+
+## Needs human review: possible phone number change
+
+The stored number was **not** found on the page, and other numbers were. Nothing was changed. Call or check the organization before editing the data file — a number found on a page may be a fax line, another office, or an unrelated business.
+
+| Entry id | Name | Stored number | Number(s) found on page | Source URL | File |
+|:---|:---|:---|:---|:---|:---|
+| `sala` | Southern Arizona Legal Aid | 1-800-248-6789 | (520) 623-9461 | `https://www.sazlegalaid.org/` | `web/src/data/resources.ts` |
+
+## Not confirmed (lastVerified left unchanged)
+
+A person needs to check each of these, fix the data file if needed, and set `lastVerified` by hand.
+
+| Entry id | Name | Stored number | URL | Why it was not confirmed | Last verified | File |
+|:---|:---|:---|:---|:---|:---|:---|
+| `911` | 911 Emergency | 911 | — | Entry has no URL for this script to check — a person must verify it | 2026-11-09 | `web/src/data/constants.ts` |
+| `dcs` | AZ DCS Child Abuse Hotline | 1-888-SOS-CHILD, 1-888-767-2445 | `https://dcs.az.gov/about/contact` | Page returned HTTP 403 | 2026-11-09 | `web/src/data/constants.ts` |
+| `211` | 211 Arizona | 2-1-1 | `https://211arizona.org/` | Page looks like a parked or for-sale domain — page title: "2-1-1 Arizona - A Program of Solari - 2-1-1 Arizona" | 2026-11-12 | `web/src/data/resources.ts` |
+| `azfbn` | Arizona Food Bank Network | (602) 528-3434 | `https://azfoodbanks.org/` | Page returned HTTP 403 | 2026-11-12 | `web/src/data/resources.ts` |
+| `cls` | Community Legal Services | 1-800-852-9075 | `https://clsaz.org/apply-for-services/` | Page returned HTTP 403 | 2026-11-10 | `web/src/data/resources.ts` |
+| `dna-legal` | DNA-People's Legal Services | 1-833-362-1102 | `https://dnalegalservices.org/contact/` | Page returned HTTP 403 | 2026-11-10 | `web/src/data/resources.ts` |
+| `dcs-ombudsman` | DCS Office of the Ombudsman | 1-877-527-0765 | `https://dcs.az.gov/resource/complaint-or-disagreement` | Page returned HTTP 403 | 2026-11-12 | `web/src/data/resources.ts` |
+| `mercy-care-chp` | Mercy Care DCS Comprehensive Health Plan (CHP) | 1-833-711-0776 | `https://dcs.az.gov/services/chp` | Page returned HTTP 403 | 2026-11-10 | `web/src/data/resources.ts` |
+| `az-etv` | Arizona Education and Training Voucher (ETV) and Tuition Waiver | — | `https://fseducation.fostersuccess.org/arizona-etv/` | Page returned HTTP 403 | 2026-11-11 | `web/src/data/resources.ts` |
+| `fafsa` | FAFSA — Federal Student Aid | 1-800-433-3243 | `https://studentaid.gov/` | link reachable, but stored number 1-800-433-3243 was NOT found on page (no phone numbers detected) — page title: "Federal Student Aid" | 2026-11-10 | `web/src/data/resources.ts` |
+| `arizonaatwork` | ARIZONA(at)WORK — Job Centers | — | `https://arizonaatwork.com/locations` | Page returned HTTP 403 | 2026-11-10 | `web/src/data/resources.ts` |
+| `mvd` | Arizona MVD — State ID and Driver License | (602) 255-0072 | `https://azdot.gov/mvd/contact-mvd` | Page returned HTTP 403 | 2026-11-10 | `web/src/data/resources.ts` |
+| `ssn-card` | Social Security card | — | — | Entry has no URL for this script to check — a person must verify it | 2026-10-12 | `web/src/data/docs.ts` |
+| `state-id` | State ID / driver's license | — | — | Entry has no URL for this script to check — a person must verify it | 2026-10-12 | `web/src/data/docs.ts` |
+| `immunizations` | Medical and shot (immunization) records | — | — | Entry has no URL for this script to check — a person must verify it | 2026-10-12 | `web/src/data/docs.ts` |
+
+## URL redirects auto-corrected
+
+None.
+
+## Confirmed
+
+| Entry id | Name | What was confirmed | File |
+|:---|:---|:---|:---|
+| `988` | 988 Suicide & Crisis Lifeline | link reachable and stored number found on page (988) | `web/src/data/constants.ts` |
+| `teen-lifeline` | Teen Lifeline Arizona | link reachable and stored number found on page (602-248-8336) | `web/src/data/constants.ts` |
+| `crisis-text` | Crisis Text Line | link reachable and stored number found on page (741741) | `web/src/data/constants.ts` |
+| `always` | ALWAYS (legal help) | link reachable with no redirect (entry has no phone number to check) | `web/src/data/constants.ts` |
+| `988` | 988 Suicide & Crisis Lifeline | link reachable and stored number found on page (988) | `web/src/data/resources.ts` |
+| `az-crisis-line` | Arizona Statewide Crisis Line | link reachable and stored number found on page (1-844-534-4673) | `web/src/data/resources.ts` |
+| `teen-lifeline` | Teen Lifeline | link reachable and stored number found on page ((602) 248-8336) | `web/src/data/resources.ts` |
+| `trevor` | The Trevor Project | link reachable and stored number found on page (1-866-488-7386) | `web/src/data/resources.ts` |
+| `safe-place` | Safe Place — TXT 4 HELP | link reachable with no redirect (entry has no phone number to check) | `web/src/data/resources.ts` |
+| `always` | ALWAYS (Arizona Legal Women and Youth Services) | link reachable and stored number found on page ((602) 248-7055) | `web/src/data/resources.ts` |
+| `az-ombudsman` | Arizona Ombudsman–Citizens' Aide | link reachable and stored number found on page ((602) 277-7292) | `web/src/data/resources.ts` |
+| `fosteringadvocates` | Fostering Advocates Arizona | link reachable with no redirect (entry has no phone number to check) | `web/src/data/resources.ts` |
+| `yati` | AHCCCS — Young Adult Transitional Insurance (YATI) | link reachable and stored number found on page ((602) 417-4000) | `web/src/data/resources.ts` |
+| `wic` | Arizona WIC | link reachable and stored number found on page (1-800-252-5942) | `web/src/data/resources.ts` |
+| `strong-families` | Strong Families AZ Helpline | link reachable and stored number found on page ((602) 345-0471) | `web/src/data/resources.ts` |
+| `our-family-reunion-house` | Our Family Services — Reunion House | link reachable and stored number found on page ((520) 320-5122) | `web/src/data/resources.ts` |
+| `our-family-young-adults` | Our Family Services — Young Adult Housing | link reachable and stored number found on page ((520) 323-1708) | `web/src/data/resources.ts` |
+| `northland` | Northland Family Help Center — Youth Shelter | link reachable and stored number found on page ((928) 527-1800) | `web/src/data/resources.ts` |
+| `nac-homebase` | Native American Connections — HomeBase Youth Services | link reachable and stored number found on page ((602) 263-5531) | `web/src/data/resources.ts` |
+| `thrive` | Thrive AZ — Aged Out Transitional Housing | link reachable and stored number found on page ((602) 544-9547) | `web/src/data/resources.ts` |
+| `newculture` | New Culture AZ | link reachable with no redirect (entry has no phone number to check) | `web/src/data/resources.ts` |
+| `azca` | Arizona's Children Association — Young Adult Services | link reachable and stored number found on page (1-800-944-7611) | `web/src/data/resources.ts` |
+| `onenten` | one·n·ten | link reachable and stored number found on page ((602) 400-2601) | `web/src/data/resources.ts` |
+| `phoenix-indian-center` | Phoenix Indian Center | link reachable and stored number found on page ((602) 264-6768) | `web/src/data/resources.ts` |
+| `tucson-indian-center` | Tucson Indian Center | link reachable and stored number found on page ((520) 884-7131) | `web/src/data/resources.ts` |
+| `asu-bridging-success` | Bridging Success at Arizona State University | link reachable with no redirect (entry has no phone number to check) | `web/src/data/resources.ts` |
+| `ua-fostering-success` | Fostering Success at the University of Arizona | link reachable with no redirect (entry has no phone number to check) | `web/src/data/resources.ts` |
+| `affcf` | Arizona Friends of Foster Children Foundation (AFFCF) | link reachable and stored number found on page ((602) 252-9445) | `web/src/data/resources.ts` |
+| `vital-records` | Arizona Vital Records — Birth Certificates | link reachable and stored number found on page ((602) 364-1300) | `web/src/data/resources.ts` |
 
 ---
 
-## Failures Requiring Manual Review
-
-### 🌐 DNS Failures (domain no longer exists) (3)
-
-#### ALWAYS (AZ Legal Aid for Youth)
-
-| Field | Value |
-|:---|:---|
-| **URL** | https://alwayslegal.org |
-| **Phone (on file)** | 1-855-ALWAYS-1 |
-| **Reason** | Network error: getaddrinfo ENOTFOUND alwayslegal.org |
-| **File** | `server/src/data/resources.ts` |
-
-#### Fostering Advocates Arizona
-
-| Field | Value |
-|:---|:---|
-| **URL** | https://fosteringadvocatesaz.org |
-| **Phone (on file)** | 602-252-9445 |
-| **Reason** | Network error: getaddrinfo ENOTFOUND fosteringadvocatesaz.org |
-| **File** | `server/src/data/resources.ts` |
-
-#### Tumbleweed Center for Youth Development
-
-| Field | Value |
-|:---|:---|
-| **URL** | https://www.tumbleweed.org |
-| **Phone (on file)** | (602) 271-9904 |
-| **Reason** | Network error: getaddrinfo EAI_AGAIN www.tumbleweed.org |
-| **File** | `server/src/data/resources.ts` |
-
-### 🚫 HTTP Errors (page moved or access denied) (10)
-
-#### AZ DCS Child Abuse Hotline
-
-| Field | Value |
-|:---|:---|
-| **URL** | https://dcs.az.gov/about/contact |
-| **Reason** | HTTP 403 — page returned an error |
-| **File** | `web/src/data/constants.ts` |
-
-#### ARIZONA@WORK — Local Job Center Locator
-
-| Field | Value |
-|:---|:---|
-| **URL** | https://arizonaatwork.com/locations |
-| **Phone (on file)** | (877) 600-2722 |
-| **Reason** | HTTP 403 — page returned an error |
-| **File** | `web/src/data/resources.ts` |
-
-#### Arizona DCS Child Abuse Hotline
-
-| Field | Value |
-|:---|:---|
-| **URL** | https://dcs.az.gov/report-child-abuse |
-| **Phone (on file)** | 1-888-767-2445 |
-| **Reason** | HTTP 403 — page returned an error |
-| **File** | `server/src/data/resources.ts` |
-
-#### Community Legal Services
-
-| Field | Value |
-|:---|:---|
-| **URL** | https://clsaz.org |
-| **Phone (on file)** | (800) 852-9075 |
-| **Reason** | HTTP 403 — page returned an error |
-| **File** | `server/src/data/resources.ts` |
-
-#### DNA People's Legal Services
-
-| Field | Value |
-|:---|:---|
-| **URL** | https://dnalegalservices.org |
-| **Phone (on file)** | (928) 871-4151 |
-| **Reason** | HTTP 403 — page returned an error |
-| **File** | `server/src/data/resources.ts` |
-
-#### Mercy Care — DCS CHP (Comprehensive Health Plan)
-
-| Field | Value |
-|:---|:---|
-| **URL** | https://www.mercycareaz.org/dcschp/index.html |
-| **Phone (on file)** | 602-212-4983 |
-| **Reason** | HTTP 403 — page returned an error |
-| **File** | `server/src/data/resources.ts` |
-
-#### Arizona Foster Care Tuition Waiver
-
-| Field | Value |
-|:---|:---|
-| **URL** | https://azregents.edu/foster-youth |
-| **Reason** | HTTP 404 — page returned an error |
-| **File** | `server/src/data/resources.ts` |
-
-#### Arizona@Work
-
-| Field | Value |
-|:---|:---|
-| **URL** | https://arizonaatwork.com |
-| **Phone (on file)** | 1-833-762-8196 |
-| **Reason** | HTTP 403 — page returned an error |
-| **File** | `server/src/data/resources.ts` |
-
-#### Arizona SNAP (Food Stamps)
-
-| Field | Value |
-|:---|:---|
-| **URL** | https://des.az.gov/services/basic-needs/food/nutrition-assistance |
-| **Phone (on file)** | 1-855-432-7587 |
-| **Reason** | HTTP 403 — page returned an error |
-| **File** | `server/src/data/resources.ts` |
-
-#### Arizona DES — Cash Assistance (TANF)
-
-| Field | Value |
-|:---|:---|
-| **URL** | https://des.az.gov/ca |
-| **Phone (on file)** | 1-855-432-7587 |
-| **Reason** | HTTP 403 — page returned an error |
-| **File** | `server/src/data/resources.ts` |
-
-### 🅿️ Parked / Suspended Domains (2)
-
-#### Copa Health
-
-| Field | Value |
-|:---|:---|
-| **URL** | https://copahealth.org |
-| **Phone (on file)** | 480-969-3800 |
-| **Reason** | Page appears to be a parked/suspended domain |
-| **File** | `server/src/data/resources.ts` |
-| **Page title** | Arizona Behavioral &amp; Mental Health Services - Copa Health |
-
-#### United Food Bank
-
-| Field | Value |
-|:---|:---|
-| **URL** | https://unitedfoodbank.org |
-| **Phone (on file)** | 480-926-4897 |
-| **Reason** | Page appears to be a parked/suspended domain |
-| **File** | `server/src/data/resources.ts` |
-| **Page title** | United Food Bank | Uniting Communities to Alleviate Hunger |
-
-### 📵 Phone Number Not Found (no candidates) (16)
-
-#### Arizona's Children Association (AzCA) — Transition supports
-
-| Field | Value |
-|:---|:---|
-| **URL** | https://www.arizonaschildren.org/ |
-| **Phone (on file)** | (480) 247-1413 |
-| **Reason** | Phone "(480) 247-1413" not found; no phone numbers detected on page |
-| **File** | `web/src/data/resources.ts` |
-| **Page title** | Arizona&#039;s Children Association - Make a Difference! |
-
-#### New Culture
-
-| Field | Value |
-|:---|:---|
-| **URL** | https://www.newcultureaz.org/ |
-| **Phone (on file)** | (602) 461-6488 |
-| **Reason** | Phone "(602) 461-6488" not found; no phone numbers detected on page |
-| **File** | `web/src/data/resources.ts` |
-
-#### Thrive AZ — Transitional Housing
-
-| Field | Value |
-|:---|:---|
-| **URL** | https://www.thriveaz.org/transitional-housing |
-| **Phone (on file)** | (520) 299-4614 |
-| **Reason** | Phone "(520) 299-4614" not found; no phone numbers detected on page |
-| **File** | `web/src/data/resources.ts` |
-
-#### Fostering Advocates Arizona
-
-| Field | Value |
-|:---|:---|
-| **URL** | https://www.fosteringadvocatesarizona.org |
-| **Phone (on file)** | (602) 266-0707 |
-| **Reason** | Phone "(602) 266-0707" not found; no phone numbers detected on page |
-| **File** | `web/src/data/resources.ts` |
-| **Page title** | Fostering Advocates Arizona - Youth. Speak. Change. |
-
-#### UMOM New Day Centers
-
-| Field | Value |
-|:---|:---|
-| **URL** | https://www.umom.org |
-| **Phone (on file)** | (602) 889-3597 |
-| **Reason** | Phone "(602) 889-3597" not found; no phone numbers detected on page |
-| **File** | `server/src/data/resources.ts` |
-| **Page title** | UMOM New Day Centers |
-
-#### Native Connections — Youth Crisis Housing
-
-| Field | Value |
-|:---|:---|
-| **URL** | https://www.nativeconnections.org |
-| **Phone (on file)** | 602-254-3247 |
-| **Reason** | Phone "602-254-3247" not found; no phone numbers detected on page |
-| **File** | `server/src/data/resources.ts` |
-| **Page title** | Home - Native American Connections |
-
-#### EMPACT-SPC
-
-| Field | Value |
-|:---|:---|
-| **URL** | https://lafronteraaz-empact.org |
-| **Phone (on file)** | 480-784-1500 |
-| **Reason** | Phone "480-784-1500" not found; no phone numbers detected on page |
-| **File** | `server/src/data/resources.ts` |
-| **Page title** | La Frontera Empact | |
-
-#### La Frontera Arizona
-
-| Field | Value |
-|:---|:---|
-| **URL** | https://lafronteraaz.org |
-| **Phone (on file)** | (520) 838-5600 |
-| **Reason** | Phone "(520) 838-5600" not found; no phone numbers detected on page |
-| **File** | `server/src/data/resources.ts` |
-| **Page title** | LA FRONTERA AZ | La Frontera |
-
-#### ASU Foster Youth Success Initiative
-
-| Field | Value |
-|:---|:---|
-| **URL** | https://fosteryouth.asu.edu |
-| **Phone (on file)** | 480-727-6282 |
-| **Reason** | Phone "480-727-6282" not found; no phone numbers detected on page |
-| **File** | `server/src/data/resources.ts` |
-| **Page title** | Home | Foster Youth ASU |
-
-#### Northern Arizona University — Foster Youth Assistance
-
-| Field | Value |
-|:---|:---|
-| **URL** | https://nau.edu/financial-aid/ |
-| **Phone (on file)** | 928-523-4951 |
-| **Reason** | Phone "928-523-4951" not found; no phone numbers detected on page |
-| **File** | `server/src/data/resources.ts` |
-| **Page title** | Guide to financial aid | NAU |
-
-#### Education and Training Voucher (ETV) — AzCA
-
-| Field | Value |
-|:---|:---|
-| **URL** | https://www.arizonaschildren.org/services/young-adult-services/ |
-| **Phone (on file)** | (800) 944-7611 |
-| **Reason** | Phone "(800) 944-7611" not found; no phone numbers detected on page |
-| **File** | `server/src/data/resources.ts` |
-| **Page title** | Young Adult Services | Support for Youth in Foster Care | Arizona&#039;s Children Association |
-
-#### Goodwill of Central & Northern Arizona
-
-| Field | Value |
-|:---|:---|
-| **URL** | https://www.goodwillaz.org |
-| **Phone (on file)** | 602-535-4000 |
-| **Reason** | Phone "602-535-4000" not found; no phone numbers detected on page |
-| **File** | `server/src/data/resources.ts` |
-| **Page title** | Goodwill of Central and Northern Arizona | Shop &amp; Donate |
-
-#### Arizona's Children Association (AzCA)
-
-| Field | Value |
-|:---|:---|
-| **URL** | https://www.arizonaschildren.org |
-| **Phone (on file)** | 1-800-944-7611 |
-| **Reason** | Phone "1-800-944-7611" not found; no phone numbers detected on page |
-| **File** | `server/src/data/resources.ts` |
-| **Page title** | Arizona&#039;s Children Association - Make a Difference! |
-
-#### One•n•Ten
-
-| Field | Value |
-|:---|:---|
-| **URL** | https://onenten.org |
-| **Phone (on file)** | (602) 400-2601 |
-| **Reason** | Phone "(602) 400-2601" not found; no phone numbers detected on page |
-| **File** | `server/src/data/resources.ts` |
-| **Page title** | LGBTQ Youth Support | one•n•ten |
-
-#### St. Mary's Food Bank
-
-| Field | Value |
-|:---|:---|
-| **URL** | https://www.stmarysfoodbank.org |
-| **Phone (on file)** | 602-242-3663 |
-| **Reason** | Phone "602-242-3663" not found; no phone numbers detected on page |
-| **File** | `server/src/data/resources.ts` |
-| **Page title** | St. Mary’s Food Bank of Arizona: Help Feed the Hungry |
-
-#### Arizona Independent Living Account (IDA)
-
-| Field | Value |
-|:---|:---|
-| **URL** | https://www.arizonaschildren.org/services/young-adult-services/ |
-| **Phone (on file)** | 1-800-944-7611 |
-| **Reason** | Phone "1-800-944-7611" not found; no phone numbers detected on page |
-| **File** | `server/src/data/resources.ts` |
-| **Page title** | Young Adult Services | Support for Youth in Foster Care | Arizona&#039;s Children Association |
-
----
-
-*Generated by `scripts/reverify-content.ts`. To fix a failed entry, update the data file and set `lastVerified` to today's date.*
+*Generated by `scripts/reverify-content.ts`. To clear an unconfirmed entry, verify it yourself, update the data file, and set `lastVerified` to today's date.*
