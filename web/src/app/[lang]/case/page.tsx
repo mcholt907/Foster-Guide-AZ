@@ -65,8 +65,8 @@ const STAGES = [
     whatEs: "El juez revisa cómo va tu plan — qué está funcionando y qué podría necesitar cambiar.",
     forYou: "Come ready with 1 or 2 things you want people to know: what's going well and what isn't. You deserve to be heard.",
     forYouEs: "Llega con 1 o 2 cosas que quieras que la gente sepa: qué va bien y qué no. Mereces que te escuchen.",
-    next: "More check-in hearings get set, or people start planning what happens long-term.",
-    nextEs: "Se programan más audiencias de seguimiento, o se empieza a planear qué pasará a largo plazo.",
+    next: "The judge sets more check-in hearings. Or people start to make a long-term plan.",
+    nextEs: "El juez fija más audiencias de seguimiento. O se empieza a hacer un plan a largo plazo.",
   },
   {
     id: "permanency",
@@ -75,19 +75,19 @@ const STAGES = [
     imgIcon: "/my_case/long_term_plan_icon.png",
     bgColor: "bg-amber-50",
     accentColor: "bg-amber-200",
-    what: "The judge talks about the long-term plan for you — like going back home, living with a guardian, or being adopted.",
-    whatEs: "El juez habla sobre el plan a largo plazo para ti — como regresar a casa, vivir con un tutor o ser adoptado/a.",
+    what: "The judge talks about your long-term plan. You might go back home, live with a guardian, or be adopted.",
+    whatEs: "El juez habla sobre tu plan a largo plazo. Tal vez regreses a casa, vivas con un tutor o te adopten.",
     forYou: "Ask your lawyer to walk you through each choice in plain words. You get to say what you want.",
     forYouEs: "Pídele a tu abogado/a que te explique cada opción en palabras sencillas. Puedes decir lo que quieres.",
-    next: "Everyone starts taking steps to make that long-term plan happen.",
-    nextEs: "Todos empiezan a dar pasos para hacer realidad ese plan a largo plazo.",
+    next: "Everyone starts to work on the plan.",
+    nextEs: "Todos empiezan a trabajar en el plan.",
   },
 ];
 
 const FAQS = [
   { q: "Do I have to go to court?", qEs: "¿Tengo que ir a la corte?", a: "Lots of kids go, and it helps the judge hear from you. Your lawyer will tell you what to expect, and you won't be alone. If going feels too hard, tell your lawyer.", aEs: "Muchos niños van, y eso ayuda a que el juez te escuche. Tu abogado/a te dirá qué esperar, y no estarás solo/a. Si ir se siente muy difícil, díselo a tu abogado/a." },
   { q: "Can I talk to the judge?", qEs: "¿Puedo hablar con el juez?", a: "Yes! You can ask your lawyer to help you talk to the judge — in court, or sometimes in a smaller room with the lawyers there. Judges want to hear from you.", aEs: "¡Sí! Puedes pedirle a tu abogado/a que te ayude a hablar con el juez — en la sala del tribunal, o a veces en un cuarto más pequeño con los abogados presentes. Los jueces quieren escucharte." },
-  { q: "What if I don't understand what's happening?", qEs: "¿Qué pasa si no entiendo lo que está pasando?", a: "Stop and ask your lawyer to explain it — that's their job. It's always okay to ask, \"What does that mean?\"", aEs: "Detente y pídele a tu abogado/a que te lo explique — ese es su trabajo. Siempre está bien preguntar: «¿Qué significa eso?»" },
+  { q: "What if I don't understand?", qEs: "¿Qué pasa si no entiendo?", a: "Stop and ask your lawyer to explain it — that's their job. It's always okay to ask, \"What does that mean?\"", aEs: "Detente y pídele a tu abogado/a que te lo explique — ese es su trabajo. Siempre está bien preguntar: «¿Qué significa eso?»" },
   { q: "How many hearings will there be?", qEs: "¿Cuántas audiencias habrá?", a: "Every case is different. Some end quickly, others take longer. Your lawyer can tell you what to expect in your case.", aEs: "Cada caso es diferente. Algunos terminan rápido, otros tardan más. Tu abogado/a puede decirte qué esperar en tu caso." },
   { q: "What does it mean if a parent's rights end?", qEs: "¿Qué significa si terminan los derechos de un padre o madre?", a: "In some cases, a judge decides that a parent can no longer make decisions for their child. Grown-ups may call this \"severance.\" It is the judge's decision. It is not your fault, and it is not because of anything you said or did. Many cases never get to this step. If you wonder about it, ask your lawyer or caseworker. It's okay to have big feelings about it.", aEs: "En algunos casos, un juez decide que un padre o madre ya no puede tomar decisiones por su hijo o hija. Es decisión del juez. No es tu culpa, y no es por nada que dijiste o hiciste. Muchos casos nunca llegan a este paso. Si tienes dudas, pregúntale a tu abogado/a o a tu trabajador/a de casos. Está bien tener sentimientos grandes sobre esto." },
 ];
@@ -226,8 +226,8 @@ function Case1012({ lang }: { lang: Lang }) {
       {/* Safe notice */}
       <div className="rounded-3xl bg-slate-50 border-2 border-slate-100 px-6 py-5 text-[15px] font-medium text-slate-600 text-center leading-relaxed">
         {lang === "es"
-          ? "Esta es información general, no consejo legal. Habla con tu abogado/a sobre tu caso — está ahí para ayudarte."
-          : "This is general information, not legal advice. Talk to your lawyer about your case — they're there to help you."}
+          ? "Esta página te ayuda a aprender. No es un abogado. Habla con tu abogado/a sobre tu caso. Está ahí para ayudarte."
+          : "This page helps you learn. It is not a lawyer. Talk to your lawyer about your case. They are there to help you."}
       </div>
     </div>
   );

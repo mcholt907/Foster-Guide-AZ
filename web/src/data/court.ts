@@ -119,8 +119,8 @@ export const WHO_IN_YOUR_CASE = [
     role_es: "Toma las grandes decisiones sobre tu caso — como dónde vives.",
     what: "The judge is in charge of your court case. The judge listens to everyone, looks at your case plan, and decides at each hearing. You have a voice here — the judge wants to know what you think.",
     what_es: "El juez está a cargo de tu caso en el tribunal. Escucha a todos, revisa tu plan de caso y decide en cada audiencia. Tienes voz aquí — el juez quiere saber lo que piensas.",
-    tip: "You can ask your lawyer to help you talk to the judge — in court, or sometimes in a smaller room with the lawyers there.",
-    tip_es: "Puedes pedirle a tu abogado/a que te ayude a hablar con el juez — en la sala del tribunal, o a veces en un cuarto más pequeño con los abogados presentes.",
+    tip: "You can ask your lawyer to help you talk to the judge. You might talk in court. Sometimes you can talk in a smaller room with the lawyers there.",
+    tip_es: "Puedes pedirle a tu abogado/a que te ayude a hablar con el juez. Tal vez hables en la sala del tribunal. A veces puedes hablar en un cuarto más pequeño con los abogados presentes.",
     teen_tips: {
       "13-15": {
         en: "It's not weird to speak up. Ask your lawyer to help you talk to the judge — in court, or sometimes in a smaller room with the lawyers there. You can also write the judge a letter and give it to your lawyer.",
@@ -173,8 +173,8 @@ export const WHO_IN_YOUR_CASE = [
     aka_es: "Defensor Especial Nombrado por el Tribunal",
     emoji: "🤝",
     color: "#2A7F8E",
-    role: "A trained volunteer from the community who gets to know you and tells the judge what they think is best for you.",
-    role_es: "Un/a voluntario/a de la comunidad, con capacitación, que te conoce y le dice al juez lo que cree que es mejor para ti.",
+    role: "A trained volunteer from the community. They get to know you and tell the judge what they think is best for you.",
+    role_es: "Un/a voluntario/a de la comunidad, con capacitación. Te conoce y le dice al juez lo que cree que es mejor para ti.",
     what: "A CASA volunteer has one job: get to know you and tell the judge what they think you need. They visit you, learn about your case, and write a report for the judge. Not every case has a CASA. If you don't have one, you can ask your caseworker or lawyer to ask for one.",
     what_es: "Un/a voluntario/a CASA tiene un solo trabajo: conocerte y decirle al juez lo que cree que necesitas. Te visita, aprende sobre tu caso y escribe un informe para el juez. No todos los casos tienen un CASA. Si no tienes uno, puedes pedirle a tu trabajador/a de casos o a tu abogado/a que solicite uno.",
     tip: "CASA volunteers do not work for DCS. They chose to be there for youth. A CASA shares what they learn with the judge, so ask them what they keep private.",
@@ -202,8 +202,8 @@ export const WHO_IN_YOUR_CASE = [
     aka_es: "También se le dice: familia de crianza, cuidador/a pariente, personal del hogar grupal",
     emoji: "🏠",
     color: "#059669",
-    role: "The adult or adults who take care of you every day — in a foster home, a relative's home, or a group home.",
-    role_es: "El adulto o los adultos que te cuidan cada día — en un hogar de crianza, en casa de un pariente o en un hogar grupal.",
+    role: "The adult or adults who take care of you every day. You might live in a foster home, a relative's home, or a group home.",
+    role_es: "El adulto o los adultos que te cuidan cada día. Tal vez vives en un hogar de crianza, en casa de un pariente o en un hogar grupal.",
     what: "Foster parents and kinship caregivers are approved by DCS to give you a home. A kinship caregiver is a relative or someone you already knew. If you live in a group home, a house manager or staff does this job. They work for the group home, not for DCS. None of them is your caseworker, but they are in charge of keeping you safe and meeting your daily needs.",
     what_es: "Los padres de crianza y los cuidadores parientes están aprobados por DCS para darte un hogar. Un cuidador pariente es un familiar o alguien que ya conocías. Si vives en un hogar grupal, un/a encargado/a o el personal hace este trabajo. Trabajan para el hogar grupal, no para DCS. Ninguno de ellos es tu trabajador/a de casos, pero están a cargo de mantenerte a salvo y de tus necesidades diarias.",
     tip: "If you are in danger right now, call 911. To report abuse any time, day or night, call 1-888-SOS-CHILD (1-888-767-2445). If you don't feel safe where you live, also tell your caseworker, lawyer, or CASA. You have the right to be safe.",
@@ -376,8 +376,8 @@ export const CASE_STAGES_TEEN: CaseStageTeen[] = [
         es: "Pregúntale a tu abogado/a: «¿Qué significa esto para mi escuela?» y «¿Podré ver a mis hermanos y hermanas?»",
       },
       "16-17": {
-        en: "Ask your lawyer: \"How does this change my school, my job, and seeing my brothers and sisters?\"",
-        es: "Pregúntale a tu abogado/a: «¿Cómo cambia esto mi escuela, mi trabajo y ver a mis hermanos y hermanas?»",
+        en: "Ask your lawyer: \"Does this change my school or my job? When will I see my brothers and sisters?\"",
+        es: "Pregúntale a tu abogado/a: «¿Esto cambia mi escuela o mi trabajo? ¿Cuándo voy a ver a mis hermanos y hermanas?»",
       },
       "18-21": {
         en: "Ask now about the Education and Training Voucher (ETV) — money for college or job training. Ask when to apply so you don't miss it.",
@@ -479,8 +479,8 @@ export const CASE_STAGES_TEEN: CaseStageTeen[] = [
     subtitle: { en: "Permanency Hearing", es: "Audiencia de Permanencia" },
     color:    "cyan",
     what: {
-      en: "The judge talks about the long-term plan for you — like going home, living with a guardian, adoption, or getting ready to be an adult.",
-      es: "El juez habla del plan a largo plazo para ti — como regresar a casa, vivir con un tutor, la adopción o prepararte para ser adulto/a.",
+      en: "The judge talks about the long-term plan for you. It could be going home, living with a guardian, or adoption. It could also be getting ready to live as an adult.",
+      es: "El juez habla del plan a largo plazo para ti. Puede ser regresar a casa, vivir con un tutor o la adopción. También puede ser prepararte para vivir como adulto/a.",
     },
     teen: {
       "13-15": {
@@ -488,12 +488,12 @@ export const CASE_STAGES_TEEN: CaseStageTeen[] = [
         es: "Esta audiencia pregunta: ¿cuál es el plan duradero? Regresar a casa, que un pariente sea tu tutor, la adopción u otro camino a largo plazo.",
       },
       "16-17": {
-        en: "For older youth, this hearing is also about life after 18: where you will live, school, work, and whether you want to stay in extended foster care.",
-        es: "Para jóvenes mayores, esta audiencia también trata de la vida después de los 18: dónde vivirás, escuela, trabajo y si quieres quedarte en el cuidado de crianza extendido.",
+        en: "For older youth, this hearing is also about life after 18. You can talk about where you will live, school, and work. You can also say if you want to stay in extended foster care.",
+        es: "Para jóvenes mayores, esta audiencia también trata de la vida después de los 18. Puedes hablar de dónde vivirás, la escuela y el trabajo. También puedes decir si quieres quedarte en el cuidado de crianza extendido.",
       },
       "18-21": {
-        en: "If you are close to 18 or older, make sure everyone knows your plan: staying in extended foster care, or moving out on your own with support.",
-        es: "Si estás cerca de los 18 o eres mayor, asegúrate de que todos sepan tu plan: quedarte en el cuidado de crianza extendido o vivir por tu cuenta con apoyo.",
+        en: "Are you close to 18, or older? Make sure everyone knows your plan. You could stay in extended foster care, or move out on your own with support.",
+        es: "¿Estás cerca de los 18 o eres mayor? Asegúrate de que todos sepan tu plan. Podrías quedarte en el cuidado de crianza extendido o vivir por tu cuenta con apoyo.",
       },
     },
     insight: {

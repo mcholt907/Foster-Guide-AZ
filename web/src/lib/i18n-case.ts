@@ -60,8 +60,8 @@ const CASE_STRINGS = {
     es: "¿No sabes si eres parte de una tribu?",
   },
   "tribal.unsure.body": {
-    en: "Ask your lawyer or caseworker if you or your parents are members of a tribe — extra protections may apply.",
-    es: "Pregúntale a tu abogado/a o a tu trabajador/a de casos si tú o tus padres son miembros de una tribu — pueden aplicar protecciones extra.",
+    en: "Ask your lawyer or caseworker if you or your parents are members of a tribe. If so, you may get extra protections.",
+    es: "Pregúntale a tu abogado/a o a tu trabajador/a de casos si tú o tus padres son miembros de una tribu. Si es así, tal vez tengas protecciones extra.",
   },
   "tribal.unsure.body.kid": {
     en: "Ask your lawyer or caseworker if you or your parents are part of a tribe. If so, there are extra rules to protect you.",

@@ -281,8 +281,8 @@ function Ask1012({ lang, band }: { lang: Lang; band: AgeBandKey }) {
           </div>
           <p className="text-gray-600 text-sm italic leading-relaxed">
             {lang === "es"
-              ? "Esta información está aquí para ayudarte a entender tus derechos, pero no es asesoramiento legal. Si tienes una pregunta específica sobre tu caso, siempre es bueno hablar con tu abogado o trabajador social."
-              : "This information is here to help you understand your rights, but it isn't legal advice. Every person's situation is a little different. If you have a specific question about your case, it's always good to talk to your lawyer or caseworker."}
+              ? "Esta página te ayuda a aprender sobre tus derechos. No es un abogado. Cada caso es un poco diferente. ¿Tienes una pregunta sobre tu caso? Habla con tu abogado/a o tu trabajador/a de casos."
+              : "This page helps you learn about your rights. It is not a lawyer. Each case is a little different. Do you have a question about your case? Talk to your lawyer or your caseworker."}
           </p>
         </div>
 
