@@ -177,7 +177,7 @@ function main(): void {
     console.log(
       `- [ ] **A.R.S. §${statute.section}** — ${statute.title}`
     );
-    console.log(`  - [Search for bills](${statute.lookupUrl})`);
+    console.log(`  - [Read the current law](${statute.lookupUrl})`);
     if (statute.affectedFiles.length > 0) {
       console.log(`  - Files to update if changed: ${statute.affectedFiles.join(", ")}`);
     }
