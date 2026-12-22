@@ -79,9 +79,9 @@ export const RESOURCES = [
     spanish: true,
     phone: "2-1-1",
     url: "https://211arizona.org/",
-    description: "Not sure who to call? Dial 2-1-1 (or 877-211-8661 from any phone). A real person helps you find food, shelter, help with bills, and more near you. It is free. English and Spanish.",
-    description_es: "¿No sabes a quién llamar? Marca 2-1-1 (o 877-211-8661 desde cualquier teléfono). Una persona real te ayuda a encontrar comida, albergue, ayuda con cuentas y más cerca de ti. Es gratis. En inglés y español.",
-    lastVerified: "2026-11-12",
+    description: "Not sure who to call? Dial 2-1-1 (or 877-211-8661 from any phone). A real person helps you find food, shelter, help with bills, and more near you. Open 9 a.m. to 7 p.m. every day. It is free. English and Spanish.",
+    description_es: "¿No sabes a quién llamar? Marca 2-1-1 (o 877-211-8661 desde cualquier teléfono). Una persona real te ayuda a encontrar comida, albergue, ayuda con cuentas y más cerca de ti. Abierto de 9 a.m. a 7 p.m. todos los días. Es gratis. En inglés y español.",
+    lastVerified: "2026-12-22",
   },
   {
     id: "azfbn",
@@ -94,7 +94,7 @@ export const RESOURCES = [
     url: "https://azfoodbanks.org/",
     description: "Find a food bank or food pantry near you anywhere in Arizona. Search the map on the website or call 602-528-3434.",
     description_es: "Encuentra un banco de comida o una despensa cerca de ti en cualquier parte de Arizona. Busca en el mapa del sitio web o llama al 602-528-3434.",
-    lastVerified: "2026-11-12",
+    lastVerified: "2026-12-22",
   },
   {
     id: "always",
@@ -120,7 +120,7 @@ export const RESOURCES = [
     url: "https://clsaz.org/apply-for-services/",
     description: "Free legal help with things like housing, benefits, and family problems for people with low income in Maricopa, La Paz, Mohave, Yavapai, and Yuma counties. Call 1-800-852-9075, Monday to Friday, 9 a.m. to 2 p.m. Say: \"I want to apply for legal help.\"",
     description_es: "Ayuda legal gratis con cosas como vivienda, beneficios y problemas familiares para personas de bajos ingresos en los condados Maricopa, La Paz, Mohave, Yavapai y Yuma. Llama al 1-800-852-9075, de lunes a viernes, de 9 a.m. a 2 p.m. Di: \"Quiero solicitar ayuda legal\".",
-    lastVerified: "2026-11-10",
+    lastVerified: "2026-12-22",
   },
   {
     id: "sala",
@@ -133,7 +133,7 @@ export const RESOURCES = [
     url: "https://www.sazlegalaid.org/",
     description: "Free legal help for people with low income in Apache, Cochise, Gila, Graham, Greenlee, Navajo, Pima, Pinal, and Santa Cruz counties. Call 1-800-248-6789 or apply on the website. Not sure you qualify? Apply anyway and they will check.",
     description_es: "Ayuda legal gratis para personas de bajos ingresos en los condados Apache, Cochise, Gila, Graham, Greenlee, Navajo, Pima, Pinal y Santa Cruz. Llama al 1-800-248-6789 o haz tu solicitud en el sitio web. ¿No sabes si calificas? Solicita de todos modos y ellos lo revisan.",
-    lastVerified: "2026-11-12",
+    lastVerified: "2026-12-22",
   },
   {
     id: "dna-legal",
@@ -146,7 +146,7 @@ export const RESOURCES = [
     url: "https://dnalegalservices.org/contact/",
     description: "Free legal help for people with low income on the Navajo and Hopi reservations and in parts of northern Arizona. Offices in Chinle, Fort Defiance, Keams Canyon, Tuba City, and Flagstaff. Call 1-833-362-1102 to apply.",
     description_es: "Ayuda legal gratis para personas de bajos ingresos en las reservaciones Navajo y Hopi y en partes del norte de Arizona. Oficinas en Chinle, Fort Defiance, Keams Canyon, Tuba City y Flagstaff. Llama al 1-833-362-1102 para solicitar ayuda.",
-    lastVerified: "2026-11-10",
+    lastVerified: "2026-12-22",
   },
   {
     id: "dcs-ombudsman",
@@ -159,7 +159,7 @@ export const RESOURCES = [
     url: "https://dcs.az.gov/resource/complaint-or-disagreement",
     description: "Have a problem with DCS (the Department of Child Safety) that your caseworker and their supervisor did not fix? Call 1-877-527-0765 or use the form on the website. You may need to leave a message. Say your name, a safe way to reach you, and what went wrong.",
     description_es: "¿Tienes un problema con el DCS (Departamento de Seguridad Infantil) que tu trabajador de caso y su supervisor no resolvieron? Llama al 1-877-527-0765 o usa el formulario del sitio web. Puede que tengas que dejar un mensaje. Di tu nombre, una forma segura de contactarte y qué salió mal.",
-    lastVerified: "2026-11-12",
+    lastVerified: "2026-12-22",
   },
   {
     id: "az-ombudsman",
@@ -198,7 +198,7 @@ export const RESOURCES = [
     url: "https://dcs.az.gov/services/chp",
     description: "This is the health plan for kids and teens in foster care. Call Member Services at 1-833-711-0776 (Monday to Friday, 8 a.m. to 5 p.m.) to find a doctor, dentist, or counselor. A nurse answers health questions at the same number day and night.",
     description_es: "Este es el plan de salud para niños y adolescentes en cuidado de crianza. Llama a Servicios al Miembro al 1-833-711-0776 (lunes a viernes, de 8 a.m. a 5 p.m.) para encontrar un doctor, dentista o consejero. Una enfermera contesta preguntas de salud en el mismo número de día y de noche.",
-    lastVerified: "2026-11-10",
+    lastVerified: "2026-12-22",
   },
   {
     id: "yati",
@@ -374,13 +374,13 @@ export const RESOURCES = [
     name: "Arizona Education and Training Voucher (ETV) and Tuition Waiver",
     categories: ["education", "money"],
     counties: ["Statewide"],
-    ages: [16, 22] as [number, number],
+    ages: [16, 25] as [number, number],
     spanish: false,
     phone: "",
     url: "https://fseducation.fostersuccess.org/arizona-etv/",
     description: "Money for college or job training if you were in foster care as a teen. One application covers the Education and Training Voucher (ETV) and the Arizona tuition waiver. You must apply again every school year. Questions? Email AzETV@fostersuccess.org.",
     description_es: "Dinero para la universidad o capacitación para el trabajo si estuviste en cuidado de crianza de adolescente. Una sola solicitud cubre el Vale de Educación y Capacitación (ETV) y la exención de matrícula de Arizona. Tienes que solicitar de nuevo cada año escolar. ¿Preguntas? Escribe a AzETV@fostersuccess.org.",
-    lastVerified: "2026-11-11",
+    lastVerified: "2026-12-22",
   },
   {
     id: "fafsa",
@@ -393,7 +393,7 @@ export const RESOURCES = [
     url: "https://studentaid.gov/",
     description: "The FAFSA is the free form you fill out to get money for college. It is the first step for most grants and scholarships. Stuck on a question? Call 1-800-433-3243.",
     description_es: "La FAFSA es el formulario gratis que llenas para recibir dinero para la universidad. Es el primer paso para la mayoría de las becas y ayudas. ¿Te atoraste en una pregunta? Llama al 1-800-433-3243.",
-    lastVerified: "2026-11-10",
+    lastVerified: "2026-12-22",
   },
   {
     id: "asu-bridging-success",
