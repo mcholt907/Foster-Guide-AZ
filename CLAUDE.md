@@ -38,7 +38,7 @@ npm run build      # type-check + production build
 npm run test:e2e   # browser tests, about a minute; does its own build on port 3410
 ```
 
-- Run the production build before pushing any TypeScript change, and before committing a multi-file refactor. `npm run test:e2e` counts as that build. Run it when pages, navigation, or crisis links change.
+- Run the production build before pushing any TypeScript change except a wording-only edit (text inside existing strings), and before committing a multi-file refactor. `npm run test:e2e` counts as that build. Run it when pages, navigation, or crisis links change.
 - Browser tests need Chromium: `npx playwright install chromium`, or set `PLAYWRIGHT_CHROMIUM_EXECUTABLE`. Set `E2E_BASE_URL` to test a server that's already running.
 - Start dev servers so they outlive the command that launched them, and confirm the server responds before saying it's running.
 - My computer runs Windows, so watch path translation in bash there. A newly installed CLI may need a new shell. Cloud sessions run Linux.
@@ -54,7 +54,7 @@ npx tsx scripts/check-staleness.ts
 
 - **Language:** plain words, youth voice, 6th-grade reading level at most. Speak to "you". Spell out acronyms (EFC, ETV) on first use. No legal jargon or corporate-speak, such as "Command Center". Use "Your", not "My".
 - **English and Spanish change together.** In Spanish, foster care is "cuidado de crianza", never "adoptivo"; a test enforces it.
-- **Dates:** entries in `resources.ts`, `constants.ts`, and `docs.ts` carry `lastVerified` (`YYYY-MM-DD`). Set it to today when you add or edit an entry. `questions.ts` has no such date, so check its phone numbers by hand.
+- **Dates:** entries in `resources.ts`, `constants.ts`, and `docs.ts` carry `lastVerified` (`YYYY-MM-DD`). Set it to today only when you checked the entry against its source. A wording-only edit keeps the old date. `questions.ts` has no such date, so check its phone numbers by hand.
 - **Phone numbers:** a wrong one must never ship. Add any number found to be wrong to `KNOWN_BAD_PHONES` in both `web/tests/unit/helpers.ts` and `scripts/validate-content.ts`. The crisis call and text buttons read from `CRISIS_PINS` in `constants.ts`.
 - **Privacy:** zero PII, no sign-up, no analytics SDKs. Preferences live in `localStorage` only.
 
@@ -96,7 +96,7 @@ npx tsx scripts/check-staleness.ts
 ## Git and PRs
 
 - Default flow: build, group related changes into logical commits, push, open a PR with `gh`, and turn on squash auto-merge without asking again. The `/pr` skill does this. Write the PR description yourself; never wait on me for it.
-- Validate YAML, especially GitHub Actions workflows, before committing. Watch for stray closing tags from generated content.
+- Validate YAML, especially GitHub Actions workflows, before committing.
 - After a major architecture change, update this file and any design doc it affects.
-- The re-verify and ingest workflows open pull requests that change links and phone numbers. A person reviews those: never auto-merge them, and never let a workflow push content data to `master`.
+- The re-verify workflow opens pull requests that update links and `lastVerified` dates, never phone numbers. The ingest workflow opens pull requests that can change phone numbers too. A person reviews both: never auto-merge them, and never let a workflow push content data to `master`.
 - Saving a reviewed report as `docs/revalidation-report-reviewed.md` makes the Tuesday ingest workflow apply it.

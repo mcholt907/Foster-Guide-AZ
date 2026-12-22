@@ -15,7 +15,8 @@ For each proposed entry, check ALL of the following:
 2. READING LEVEL
    - 10-12 band: 4th grade at most, short sentences only
    - 13-15 band: 6th grade at most
-   - All bands: every acronym is spelled out first in the same sentence
+   - 16-17 and 18-21 bands: 6th grade at most
+   - All bands: every acronym is spelled out on first use in the entry
 
 3. TRAUMA-INFORMED LANGUAGE. Flag any of:
    - "the system"            → use "foster care" or "DCS"
@@ -33,7 +34,7 @@ For each proposed entry, check ALL of the following:
 
 6. SOURCE
    - Every legal claim has a citation, and every other fact has a source you could open.
-   - `lastVerified` is today's date on entries that carry it.
+   - `lastVerified` is today's date on entries that were added or checked against the source. A wording-only edit keeps the old date.
 
 OUTPUT, for each entry:
 ✅ PASS — ready to add

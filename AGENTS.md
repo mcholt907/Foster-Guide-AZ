@@ -35,7 +35,7 @@ Run commands from each app directory.
 ## Testing Guidelines
 - `web/tests/unit` (Vitest) and `web/tests/e2e` (Playwright) cover the live site; `server/src/**/*.test.ts` covers the retired backend.
 - Add or update tests when changing behavior in `web/src`.
-- For content changes, run validation scripts in `scripts/` and update affected report docs when needed.
+- For content changes, run validation scripts in `scripts/`.
 
 ## Commit & Pull Request Guidelines
 Follow Conventional Commit style seen in history:
