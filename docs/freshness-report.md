@@ -1,6 +1,6 @@
 # FosterHub AZ — Content Freshness Report
 
-> Generated: **2026-12-02**
+> Generated: **2026-12-21**
 
 ---
 
@@ -8,10 +8,10 @@
 
 | Metric | Value |
 |:---|:---|
-| **Overall Content Health** | 🟡 **88%** within SLA |
+| **Overall Content Health** | 🔴 **67%** within SLA |
 | Total tracked entries | 49 |
-| Within SLA | ✅ 43 |
-| Overdue | 🔴 6 |
+| Within SLA | ✅ 33 |
+| Overdue | 🔴 16 |
 
 ### SLA Thresholds
 
@@ -26,77 +26,77 @@
 
 ## Crisis Contacts
 
-> 0% within 14-day SLA (0/6)
+> 67% within 14-day SLA (4/6)
 
 | Status | Entry | Last Verified | Age (days) | SLA |
 |:---|:---|:---|:---|:---|
-| 🔴 | ALWAYS (legal help) | 2026-11-02 | 30 | 14 |
-| 🔴 | 911 Emergency | 2026-11-09 | 23 | 14 |
-| 🔴 | AZ DCS Child Abuse Hotline | 2026-11-09 | 23 | 14 |
-| 🔴 | 988 Suicide & Crisis Lifeline | 2026-11-12 | 20 | 14 |
-| 🔴 | Teen Lifeline Arizona | 2026-11-12 | 20 | 14 |
-| 🔴 | Crisis Text Line | 2026-11-12 | 20 | 14 |
+| 🔴 | 911 Emergency | 2026-11-09 | 42 | 14 |
+| 🔴 | AZ DCS Child Abuse Hotline | 2026-11-09 | 42 | 14 |
+| ✅ | 988 Suicide & Crisis Lifeline | 2026-12-21 | 0 | 14 |
+| ✅ | Teen Lifeline Arizona | 2026-12-21 | 0 | 14 |
+| ✅ | Crisis Text Line | 2026-12-21 | 0 | 14 |
+| ✅ | ALWAYS (legal help) | 2026-12-21 | 0 | 14 |
 
 ---
 
 ## Web Resources
 
-> 100% within 30-day SLA (36/36)
+> 69% within 30-day SLA (25/36)
 
 | Status | Entry | Last Verified | Age (days) | SLA |
 |:---|:---|:---|:---|:---|
-| 🟡 | Community Legal Services | 2026-11-10 | 22 | 30 |
-| 🟡 | DNA-People's Legal Services | 2026-11-10 | 22 | 30 |
-| 🟡 | Mercy Care DCS Comprehensive Health Plan (CHP) | 2026-11-10 | 22 | 30 |
-| 🟡 | FAFSA — Federal Student Aid | 2026-11-10 | 22 | 30 |
-| 🟡 | ARIZONA@WORK — Job Centers | 2026-11-10 | 22 | 30 |
-| 🟡 | Arizona MVD — State ID and Driver License | 2026-11-10 | 22 | 30 |
-| 🟡 | Arizona Education and Training Voucher (ETV) and Tuition Waiver | 2026-11-11 | 21 | 30 |
-| 🟡 | 988 Suicide & Crisis Lifeline | 2026-11-12 | 20 | 30 |
-| 🟡 | Arizona Statewide Crisis Line | 2026-11-12 | 20 | 30 |
-| 🟡 | Teen Lifeline | 2026-11-12 | 20 | 30 |
-| 🟡 | The Trevor Project | 2026-11-12 | 20 | 30 |
-| 🟡 | Safe Place — TXT 4 HELP | 2026-11-12 | 20 | 30 |
-| 🟡 | 211 Arizona | 2026-11-12 | 20 | 30 |
-| 🟡 | Arizona Food Bank Network | 2026-11-12 | 20 | 30 |
-| 🟡 | ALWAYS (Arizona Legal Women and Youth Services) | 2026-11-12 | 20 | 30 |
-| 🟡 | Southern Arizona Legal Aid | 2026-11-12 | 20 | 30 |
-| 🟡 | DCS Office of the Ombudsman | 2026-11-12 | 20 | 30 |
-| 🟡 | Arizona Ombudsman–Citizens' Aide | 2026-11-12 | 20 | 30 |
-| 🟡 | Fostering Advocates Arizona | 2026-11-12 | 20 | 30 |
-| 🟡 | AHCCCS — Young Adult Transitional Insurance (YATI) | 2026-11-12 | 20 | 30 |
-| 🟡 | Arizona WIC | 2026-11-12 | 20 | 30 |
-| 🟡 | Strong Families AZ Helpline | 2026-11-12 | 20 | 30 |
-| 🟡 | Our Family Services — Reunion House | 2026-11-12 | 20 | 30 |
-| 🟡 | Our Family Services — Young Adult Housing | 2026-11-12 | 20 | 30 |
-| 🟡 | Northland Family Help Center — Youth Shelter | 2026-11-12 | 20 | 30 |
-| 🟡 | Native American Connections — HomeBase Youth Services | 2026-11-12 | 20 | 30 |
-| 🟡 | Thrive AZ — Aged Out Transitional Housing | 2026-11-12 | 20 | 30 |
-| 🟡 | New Culture AZ | 2026-11-12 | 20 | 30 |
-| 🟡 | Arizona's Children Association — Young Adult Services | 2026-11-12 | 20 | 30 |
-| 🟡 | one·n·ten | 2026-11-12 | 20 | 30 |
-| 🟡 | Phoenix Indian Center | 2026-11-12 | 20 | 30 |
-| 🟡 | Tucson Indian Center | 2026-11-12 | 20 | 30 |
-| 🟡 | Bridging Success at Arizona State University | 2026-11-12 | 20 | 30 |
-| 🟡 | Fostering Success at the University of Arizona | 2026-11-12 | 20 | 30 |
-| 🟡 | Arizona Friends of Foster Children Foundation (AFFCF) | 2026-11-12 | 20 | 30 |
-| 🟡 | Arizona Vital Records — Birth Certificates | 2026-11-12 | 20 | 30 |
+| 🔴 | Community Legal Services | 2026-11-10 | 41 | 30 |
+| 🔴 | DNA-People's Legal Services | 2026-11-10 | 41 | 30 |
+| 🔴 | Mercy Care DCS Comprehensive Health Plan (CHP) | 2026-11-10 | 41 | 30 |
+| 🔴 | FAFSA — Federal Student Aid | 2026-11-10 | 41 | 30 |
+| 🔴 | ARIZONA@WORK — Job Centers | 2026-11-10 | 41 | 30 |
+| 🔴 | Arizona MVD — State ID and Driver License | 2026-11-10 | 41 | 30 |
+| 🔴 | Arizona Education and Training Voucher (ETV) and Tuition Waiver | 2026-11-11 | 40 | 30 |
+| 🔴 | 211 Arizona | 2026-11-12 | 39 | 30 |
+| 🔴 | Arizona Food Bank Network | 2026-11-12 | 39 | 30 |
+| 🔴 | Southern Arizona Legal Aid | 2026-11-12 | 39 | 30 |
+| 🔴 | DCS Office of the Ombudsman | 2026-11-12 | 39 | 30 |
+| ✅ | 988 Suicide & Crisis Lifeline | 2026-12-21 | 0 | 30 |
+| ✅ | Arizona Statewide Crisis Line | 2026-12-21 | 0 | 30 |
+| ✅ | Teen Lifeline | 2026-12-21 | 0 | 30 |
+| ✅ | The Trevor Project | 2026-12-21 | 0 | 30 |
+| ✅ | Safe Place — TXT 4 HELP | 2026-12-21 | 0 | 30 |
+| ✅ | ALWAYS (Arizona Legal Women and Youth Services) | 2026-12-21 | 0 | 30 |
+| ✅ | Arizona Ombudsman–Citizens' Aide | 2026-12-21 | 0 | 30 |
+| ✅ | Fostering Advocates Arizona | 2026-12-21 | 0 | 30 |
+| ✅ | AHCCCS — Young Adult Transitional Insurance (YATI) | 2026-12-21 | 0 | 30 |
+| ✅ | Arizona WIC | 2026-12-21 | 0 | 30 |
+| ✅ | Strong Families AZ Helpline | 2026-12-21 | 0 | 30 |
+| ✅ | Our Family Services — Reunion House | 2026-12-21 | 0 | 30 |
+| ✅ | Our Family Services — Young Adult Housing | 2026-12-21 | 0 | 30 |
+| ✅ | Northland Family Help Center — Youth Shelter | 2026-12-21 | 0 | 30 |
+| ✅ | Native American Connections — HomeBase Youth Services | 2026-12-21 | 0 | 30 |
+| ✅ | Thrive AZ — Aged Out Transitional Housing | 2026-12-21 | 0 | 30 |
+| ✅ | New Culture AZ | 2026-12-21 | 0 | 30 |
+| ✅ | Arizona's Children Association — Young Adult Services | 2026-12-21 | 0 | 30 |
+| ✅ | one·n·ten | 2026-12-21 | 0 | 30 |
+| ✅ | Phoenix Indian Center | 2026-12-21 | 0 | 30 |
+| ✅ | Tucson Indian Center | 2026-12-21 | 0 | 30 |
+| ✅ | Bridging Success at Arizona State University | 2026-12-21 | 0 | 30 |
+| ✅ | Fostering Success at the University of Arizona | 2026-12-21 | 0 | 30 |
+| ✅ | Arizona Friends of Foster Children Foundation (AFFCF) | 2026-12-21 | 0 | 30 |
+| ✅ | Arizona Vital Records — Birth Certificates | 2026-12-21 | 0 | 30 |
 
 ---
 
 ## Identity Documents
 
-> 100% within 60-day SLA (7/7)
+> 57% within 60-day SLA (4/7)
 
 | Status | Entry | Last Verified | Age (days) | SLA |
 |:---|:---|:---|:---|:---|
-| 🟡 | Social Security card | 2026-10-12 | 51 | 60 |
-| 🟡 | State ID / driver's license | 2026-10-12 | 51 | 60 |
-| 🟡 | Medical and shot (immunization) records | 2026-10-12 | 51 | 60 |
-| ✅ | Health insurance (AHCCCS) card | 2026-11-11 | 21 | 60 |
-| ✅ | School records and transcripts | 2026-11-11 | 21 | 60 |
-| ✅ | Tribal enrollment card or Certificate of Indian Blood | 2026-11-11 | 21 | 60 |
-| ✅ | Birth certificate | 2026-11-13 | 19 | 60 |
+| 🔴 | Social Security card | 2026-10-12 | 70 | 60 |
+| 🔴 | State ID / driver's license | 2026-10-12 | 70 | 60 |
+| 🔴 | Medical and shot (immunization) records | 2026-10-12 | 70 | 60 |
+| 🟡 | Health insurance (AHCCCS) card | 2026-11-11 | 40 | 60 |
+| 🟡 | School records and transcripts | 2026-11-11 | 40 | 60 |
+| 🟡 | Tribal enrollment card or Certificate of Indian Blood | 2026-11-11 | 40 | 60 |
+| 🟡 | Birth certificate | 2026-11-13 | 38 | 60 |
 
 ---
 
