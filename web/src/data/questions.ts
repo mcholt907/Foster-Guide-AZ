@@ -214,7 +214,7 @@ export const QUESTIONS: QAEntry[] = [
     },
     answer: {
       en: "You have options — and you don't have to just accept it. Start by telling your caseworker directly. If that doesn't help, ask to speak to their supervisor. Still nothing? You can contact the DCS ombudsman at 1-877-527-0765 — their job is to help when DCS isn't doing right by you. You can also tell your lawyer or your CASA volunteer. None of these people will get you in trouble for speaking up.",
-      es: "Tienes opciones — y no tienes que aceptarlo. Empieza diciéndole a tu trabajador/a de casos directamente. Si eso no ayuda, pide hablar con su supervisor/a. ¿Sigue sin haber cambios? Puedes contactar al defensor del pueblo de DCS al 1-877-527-0765 — su trabajo es ayudar cuando DCS no está haciendo lo correcto por ti.",
+      es: "Tienes opciones — y no tienes que aceptarlo. Empieza diciéndole a tu trabajador/a de casos directamente. Si eso no ayuda, pide hablar con su supervisor/a. ¿Sigue sin haber cambios? Puedes contactar al defensor del pueblo de DCS al 1-877-527-0765 — su trabajo es ayudar cuando DCS no está haciendo lo correcto por ti. También puedes decírselo a tu abogado/a o a tu voluntario/a de CASA. Ninguna de estas personas te va a meter en problemas por hablar.",
     },
     keywords: {
       en: ["ignored", "nobody listens", "no one listens", "not listening", "complain", "complaint", "report a problem", "unfair", "treated badly", "not fair", "who do i tell", "file a complaint", "grievance"],
@@ -234,7 +234,7 @@ export const QUESTIONS: QAEntry[] = [
     },
     answer: {
       en: "Yes — you have the right to a lawyer in your dependency case. If you don't know who your lawyer is, ask your caseworker. Your lawyer is there to represent what you want, not just what adults think is best for you. They can speak for you in court and help you understand what's happening.",
-      es: "Sí — tienes derecho a un abogado/a en tu caso de dependencia. Si no sabes quién es tu abogado/a, pregúntale a tu trabajador/a de casos. Tu abogado/a está ahí para representar lo que tú quieres, no solo lo que los adultos creen que es mejor para ti.",
+      es: "Sí — tienes derecho a un abogado/a en tu caso de dependencia. Si no sabes quién es tu abogado/a, pregúntale a tu trabajador/a de casos. Tu abogado/a está ahí para representar lo que tú quieres, no solo lo que los adultos creen que es mejor para ti. Puede hablar por ti en la corte y ayudarte a entender lo que está pasando.",
     },
     keywords: {
       en: ["lawyer", "attorney", "do i get a lawyer", "free lawyer", "who is my lawyer", "legal help", "laywer", "lawer", "atorney"],
@@ -457,7 +457,7 @@ export const QUESTIONS: QAEntry[] = [
     },
     answer: {
       en: "A dependency hearing is a court meeting where a judge decides whether you need to be in foster care. It usually happens early in your case. The judge will hear from DCS and your family to figure out what's safest for you. You can attend, and your lawyer will speak on your behalf. It can feel scary, but it's okay to ask your lawyer to explain what's happening before you go.",
-      es: "Una audiencia de dependencia es una reunión en el tribunal donde un juez decide si necesitas estar en el sistema de cuidado de crianza. Generalmente ocurre al principio de tu caso. El juez escuchará a DCS y a tu familia para determinar qué es más seguro para ti.",
+      es: "Una audiencia de dependencia es una reunión en el tribunal donde un juez decide si necesitas estar en el sistema de cuidado de crianza. Generalmente ocurre al principio de tu caso. El juez escuchará a DCS y a tu familia para determinar qué es más seguro para ti. Puedes ir, y tu abogado/a hablará por ti. Puede dar miedo, pero está bien pedirle a tu abogado/a que te explique antes lo que va a pasar.",
     },
     keywords: {
       en: ["dependency", "hearing", "court", "judge", "court date", "what is court", "go to court", "dependancy"],
@@ -495,7 +495,7 @@ export const QUESTIONS: QAEntry[] = [
     },
     answer: {
       en: "Yes. You have the right to be heard at your court hearings. You can speak directly to the judge, or your lawyer can speak on your behalf — or both. If you're nervous, it helps to write down what you want to say ahead of time and practice it with your lawyer. Judges want to know what you think, especially about where you want to live and who you want to be with.",
-      es: "Sí. Tienes derecho a ser escuchado/a en tus audiencias. Puedes hablarle directamente al juez, o tu abogado/a puede hablar en tu nombre — o ambos. Si estás nervioso/a, ayuda escribir lo que quieres decir con anticipación y practicarlo con tu abogado/a.",
+      es: "Sí. Tienes derecho a ser escuchado/a en tus audiencias. Puedes hablarle directamente al juez, o tu abogado/a puede hablar en tu nombre — o ambos. Si estás nervioso/a, ayuda escribir lo que quieres decir con anticipación y practicarlo con tu abogado/a. Los jueces quieren saber lo que piensas, sobre todo dónde quieres vivir y con quién quieres estar.",
     },
     keywords: {
       en: ["talk to the judge", "speak in court", "tell the judge", "go to court", "do i have to go to court", "scared of court", "testify", "letter to the judge"],
@@ -649,7 +649,7 @@ export const QUESTIONS: QAEntry[] = [
     },
     answer: {
       en: "Your lawyer — sometimes called your attorney or your counsel — is there to represent what you want. Not what your parents want. Not what DCS wants. What YOU want. They speak for you in court, help you understand what's happening in your case, and can push back on decisions you disagree with. If you don't know who your lawyer is, ask your caseworker right away.",
-      es: "Tu abogado/a está ahí para representar lo que tú quieres. No lo que quieren tus padres. No lo que quiere DCS. Lo que TÚ quieres. Habla por ti en el tribunal, te ayuda a entender lo que está pasando en tu caso y puede cuestionar decisiones con las que no estás de acuerdo.",
+      es: "Tu abogado/a está ahí para representar lo que tú quieres. No lo que quieren tus padres. No lo que quiere DCS. Lo que TÚ quieres. Habla por ti en el tribunal, te ayuda a entender lo que está pasando en tu caso y puede cuestionar decisiones con las que no estás de acuerdo. Si no sabes quién es tu abogado/a, pregúntale de inmediato a tu trabajador/a de casos.",
     },
     answer1012: {
       en: "Your lawyer (also called your attorney) works for YOU. Their job is to listen to what YOU want and tell the judge. They're not there for your parents or for DCS — they're there for you. They can help you understand what's happening and speak up for you. If you don't know who your lawyer is, ask your caseworker.",
