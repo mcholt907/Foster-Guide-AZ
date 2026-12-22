@@ -16,7 +16,7 @@ For each proposed entry, check ALL of the following:
    - 10-12 band: 4th grade at most, short sentences only
    - 13-15 band: 6th grade at most
    - 16-17 and 18-21 bands: 6th grade at most
-   - All bands: every acronym is spelled out first in the same sentence
+   - All bands: every acronym is spelled out on first use in the entry
 
 3. TRAUMA-INFORMED LANGUAGE. Flag any of:
    - "the system"            → use "foster care" or "DCS"
