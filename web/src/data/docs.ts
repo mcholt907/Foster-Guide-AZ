@@ -45,13 +45,13 @@ export const IMPORTANT_DOCS: readonly ImportantDoc[] = [
     steps: [
       "Ask your caseworker for your Social Security number — it should be in your case file.",
       "To get a physical replacement card, go to ssa.gov or call 1-800-772-1213.",
-      "Bring your birth certificate when you apply (or ask your caseworker to help).",
+      "Bring one original paper that shows who you are, like a state ID. No ID yet? Ask if your school ID or health insurance card will work. A birth certificate does not count for this. Your caseworker can help.",
       "Replacement cards are free — you can get up to 3 per year.",
     ],
     steps_es: [
       "Pídele a tu trabajador/a de casos tu número de Seguro Social — debe estar en tu expediente.",
       "Para obtener una tarjeta de reemplazo, ve a ssa.gov o llama al 1-800-772-1213.",
-      "Lleva tu acta de nacimiento cuando solicites (o pídele a tu trabajador/a que te ayude).",
+      "Lleva un documento original que muestre quién eres, como una identificación estatal. ¿Todavía no tienes una? Pregunta si aceptan tu identificación de la escuela o tu tarjeta de seguro médico. El acta de nacimiento no sirve para esto. Tu trabajador/a de casos te puede ayudar.",
       "Las tarjetas de reemplazo son gratis — puedes obtener hasta 3 por año.",
     ],
     contact: "Social Security Administration: 1-800-772-1213",
@@ -67,14 +67,14 @@ export const IMPORTANT_DOCS: readonly ImportantDoc[] = [
     steps: [
       "Get your birth certificate and Social Security card before you go.",
       "Visit an Arizona MVD office or start at azmvdnow.gov.",
-      "Ask your caseworker about a fee waiver — foster youth often qualify.",
-      "Bring proof of Arizona address (a letter from DCS on their letterhead works).",
+      "If you are under 18 and in DCS custody, an Arizona ID card is free. It is the law (A.R.S. §28-3165). This does not cover a driver's license. If you are 18 or older, ask your caseworker who pays.",
+      "Bring papers that show your Arizona address. MVD often asks for two. You can ask your caseworker for a letter from DCS, but call MVD first to see if it counts: (602) 255-0072.",
     ],
     steps_es: [
       "Consigue tu acta de nacimiento y tarjeta de Seguro Social antes de ir.",
       "Visita una oficina de MVD de Arizona o comienza en azmvdnow.gov.",
-      "Pregúntale a tu trabajador/a de casos sobre una exención de tarifas — muchos jóvenes en cuidado de crianza califican.",
-      "Lleva comprobante de domicilio en Arizona (una carta de DCS en su membrete funciona).",
+      "Si tienes menos de 18 años y estás bajo la custodia de DCS, la tarjeta de identificación de Arizona es gratis. Es la ley (A.R.S. §28-3165). Esto no incluye la licencia de conducir. Si tienes 18 años o más, pregúntale a tu trabajador/a de casos quién paga.",
+      "Lleva documentos que muestren tu dirección en Arizona. MVD muchas veces pide dos. Puedes pedirle a tu trabajador/a de casos una carta de DCS, pero llama primero a MVD para saber si la aceptan: (602) 255-0072.",
     ],
     contact: "AZ Motor Vehicle Division: azmvdnow.gov",
     contact_es: "División de Vehículos de Motor de AZ: azmvdnow.gov",
@@ -102,7 +102,7 @@ export const IMPORTANT_DOCS: readonly ImportantDoc[] = [
     ],
     contact: "AZ Immunization Registry: (602) 364-3630",
     contact_es: "Registro de Vacunas de AZ: (602) 364-3630",
-    lastVerified: "2026-10-12",
+    lastVerified: "2026-12-22",
   },
   {
     id: "health-card",

@@ -114,7 +114,8 @@ export const LEFT_CARE_STARTERS: StarterQuestion[] = [
 /**
  * "Start here" cards for a young adult who has left care. Every next step
  * works without a caseworker. Phone numbers here are the ones already
- * verified in data/resources.ts (2-1-1 Arizona; AHCCCS 602-417-4000).
+ * verified in data/resources.ts (2-1-1 Arizona, which is not open at night; TXT 4
+ * HELP 44357, which is; AHCCCS 602-417-4000).
  */
 export interface LeftCareStep {
   id: "stay" | "return" | "health" | "school" | "papers";
@@ -128,8 +129,8 @@ export const LEFT_CARE_STEPS: LeftCareStep[] = [
     id: "stay",
     title: { en: "A place to stay", es: "Un lugar donde quedarte" },
     body: {
-      en: "Nowhere to sleep tonight? Call 2-1-1, any time. They can find a shelter bed near you. If you are in danger, call 911.",
-      es: "¿No tienes dónde dormir hoy? Llama al 2-1-1, a cualquier hora. Pueden encontrarte una cama en un refugio cerca. Si estás en peligro, llama al 911.",
+      en: "Nowhere to sleep tonight? Call 2-1-1, open 9 a.m. to 7 p.m. every day. They can help you find a shelter. Any other time, text SAFE and where you are to 44357. If you are in danger, call 911.",
+      es: "¿No tienes dónde dormir hoy? Llama al 2-1-1, abierto de 9 a.m. a 7 p.m. todos los días. Te pueden ayudar a encontrar un refugio. A cualquier otra hora, envía la palabra SAFE y dónde estás al 44357. Si estás en peligro, llama al 911.",
     },
     answerId: "q-nowhere-to-go-tonight",
   },

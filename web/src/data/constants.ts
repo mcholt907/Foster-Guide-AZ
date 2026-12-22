@@ -37,7 +37,7 @@ export const CRISIS_PINS = [
     telDisplay: "911",
     crisis: true,
     compact: true,
-    lastVerified: "2026-11-09",
+    lastVerified: "2026-12-22",
   },
   {
     id: "988",
@@ -105,7 +105,7 @@ export const CRISIS_PINS = [
     telDisplay: "1-888-767-2445",
     crisis: true,
     compact: true,
-    lastVerified: "2026-11-09",
+    lastVerified: "2026-12-22",
   },
   {
     id: "always",
