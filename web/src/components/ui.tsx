@@ -173,8 +173,8 @@ export function SafeNotice({ lang }: { lang?: Lang | null }) {
       </div>
       <div className="mt-1">
         {lang === "es"
-          ? "Este sitio comparte información para ayudarte a entender tu situación — pero no puede dar consejos legales ni médicos. Para tu situación específica, habla con tu trabajador/a de casos, abogado/a o un adulto de confianza."
-          : "This site shares information to help you understand your situation — but it can't give legal or medical advice. For your specific situation, talk to your caseworker, lawyer, or a trusted adult."}
+          ? "Este sitio te ayuda a aprender. No es un abogado ni un doctor. ¿Tienes una pregunta sobre tu caso o tu salud? Habla con tu trabajador/a de casos, tu abogado/a o un adulto de confianza."
+          : "This site helps you learn. It is not a lawyer or a doctor. Do you have a question about your case or your health? Talk to your caseworker, your lawyer, or a grown-up you trust."}
       </div>
     </div>
   );
