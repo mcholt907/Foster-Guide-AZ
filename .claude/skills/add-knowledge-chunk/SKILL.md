@@ -16,6 +16,7 @@ Done means: a young person can act on it safely, it says the same thing in Engli
 | Organizations and programs | `web/src/data/resources.ts` (keep entries flat; the validator reads this file with regexes) |
 | Crisis lines | `CRISIS_PINS` in `web/src/data/constants.ts` |
 | Documents youth need | `web/src/data/docs.ts` |
+| Future page (getting ready for adult life, all age bands) | `web/src/data/future.ts` |
 | Find Answers questions | `web/src/data/questions.ts` |
 
 Copy the shape of a nearby entry; the types are in the same file. `server/src/data/` fed the retired AI chat. Change it only when asked to by name, using the `KnowledgeChunk` type in `server/src/types/index.ts`.
