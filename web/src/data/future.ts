@@ -318,8 +318,8 @@ export const FUTURE_BANDS: Record<TeenBand, FutureBandContent> = {
           es: "Hay programas de vivienda solo para jóvenes adultos que estuvieron en cuidado de crianza. Uno es el vale Foster Youth to Independence, que puede ayudarte a pagar la renta por un tiempo. No lo puedes solicitar tú solo/a. DCS tiene que mandar tu nombre a la oficina de vivienda. No hay en todas las zonas, así que pregunta.",
         },
         tryThis: {
-          en: "Ask your caseworker, or call 2-1-1: \"Can I be referred for a Foster Youth to Independence housing voucher?\"",
-          es: "Pregúntale a tu trabajador/a de casos, o llama al 2-1-1: \"¿Me pueden referir para un vale de vivienda Foster Youth to Independence?\"",
+          en: "Ask your caseworker, or call 2-1-1. You can say: \"I want to apply for a Foster Youth to Independence housing voucher. Who can refer me?\"",
+          es: "Pregúntale a tu trabajador/a de casos, o llama al 2-1-1. Puedes decir: \"Quiero solicitar un vale de vivienda Foster Youth to Independence. ¿Quién me puede referir?\"",
         },
       },
       {

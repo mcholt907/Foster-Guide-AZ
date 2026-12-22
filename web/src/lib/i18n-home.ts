@@ -156,8 +156,8 @@ export const LEFT_CARE_STEPS: LeftCareStep[] = [
     id: "school",
     title: { en: "School, training and work", es: "Escuela, capacitación y trabajo" },
     body: {
-      en: "There is money for college or job training for young people who were in foster care, and a tuition waiver at Arizona public colleges if you are under 23. Tell the school's financial aid office you were in foster care.",
-      es: "Hay dinero para la universidad o capacitación para jóvenes que estuvieron en cuidado de crianza, y una exención de matrícula en las universidades públicas de Arizona si tienes menos de 23. Dile a la oficina de ayuda financiera que estuviste en cuidado de crianza.",
+      en: "There is money for college or job training if you were in foster care. If you are under 23, an Arizona public college may also waive your tuition. That means you don't pay for classes. Tell the school's financial aid office you were in foster care.",
+      es: "Hay dinero para la universidad o para capacitarte para un trabajo si estuviste en cuidado de crianza. Si tienes menos de 23, una universidad pública de Arizona tal vez tampoco te cobre la matrícula. Eso quiere decir que no pagas las clases. Dile a la oficina de ayuda financiera que estuviste en cuidado de crianza.",
     },
     answerId: "q-what-is-etv",
   },
