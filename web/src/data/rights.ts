@@ -173,8 +173,8 @@ export const RIGHTS: Right[] = [
     citation: "A.R.S. §8-529(A)(4), (28)",
     tiers: {
       "10-12": {
-        plain: "You can usually visit and talk with your brothers and sisters. The adults in your case should help make that happen.",
-        plain_es: "Por lo general puedes visitar a tus hermanos y hermanas y hablar con ellos. Los adultos en tu caso deben ayudar a que eso pase.",
+        plain: "You can usually visit and talk with your brothers and sisters. The adults in your case should help make that happen. If you don't live together, your caseworker must tell you at least every 30 days what is being done to find a home where you can be together.",
+        plain_es: "Por lo general puedes visitar a tus hermanos y hermanas y hablar con ellos. Los adultos en tu caso deben ayudar a que eso pase. Si no viven juntos, tu trabajador/a de casos debe decirte por lo menos cada 30 días qué se está haciendo para encontrar un hogar donde puedan estar juntos.",
         example: "If you haven't been able to see your brother or sister, you can ask your caseworker: “Why not, and when can I?”",
         example_es: "Si no has podido ver a tu hermano o hermana, puedes preguntarle a tu trabajador/a de casos: “¿Por qué no, y cuándo puedo?”",
         howToAsk: "Ask your caseworker: “When can I see my brother or sister? Who makes that happen?” If you need help asking, a teacher or trusted adult can ask for you.",
@@ -183,8 +183,8 @@ export const RIGHTS: Right[] = [
         ifIgnored_es: "Dile a tu abogado/a o a tu GAL que no has podido ver a tu hermano o hermana. Pueden pedirle ayuda al juez en la próxima audiencia.",
       },
       "13-15": {
-        plain: "You can usually stay in contact with your brothers and sisters — unless a judge has decided it isn't safe. You can always ask about it.",
-        plain_es: "Por lo general puedes mantenerte en contacto con tus hermanos y hermanas — a menos que un juez haya decidido que no es seguro. Siempre puedes preguntar.",
+        plain: "You can usually stay in contact with your brothers and sisters — unless a judge has decided it isn't safe. You can always ask about it. If you don't live together, DCS must update you at least every 30 days on its work to place you with them or with relatives.",
+        plain_es: "Por lo general puedes mantenerte en contacto con tus hermanos y hermanas — a menos que un juez haya decidido que no es seguro. Siempre puedes preguntar. Si no viven juntos, DCS debe informarte por lo menos cada 30 días sobre lo que está haciendo para que vivas con ellos o con familiares.",
         example: "Ask your caseworker: “When is my next visit with my brother or sister, and who sets it up?”",
         example_es: "Pregúntale a tu trabajador/a de casos: “¿Cuándo es mi próxima visita con mi hermano o hermana, y quién la organiza?”",
         howToAsk: "Ask for a date, not just a promise: “When is my next sibling visit, and who sets it up?” Write down what they say.",
@@ -197,8 +197,8 @@ export const RIGHTS: Right[] = [
         plain_es: "Por lo general puedes tener contacto con tus hermanos y hermanas, a menos que un juez haya decidido que no es seguro. Si no está pasando, puedes pedir una razón clara y un plan para arreglarlo. Mereces una respuesta de verdad.",
         example: "If your caseworker doesn't follow through, you can ask to speak with their supervisor.",
         example_es: "Si tu trabajador/a de casos no cumple, puedes pedir hablar con su supervisor.",
-        howToAsk: "Ask for a written schedule of visits. If contact is being limited, ask for the reason in writing.",
-        howToAsk_es: "Pide un horario de visitas por escrito. Si están limitando el contacto, pide la razón por escrito.",
+        howToAsk: "Ask for a written schedule of visits. If contact is being limited, ask for the reason in writing. If you don't live together, DCS must update you at least every 30 days. You can ask: “What have you done this month to place us together, or with relatives?”",
+        howToAsk_es: "Pide un horario de visitas por escrito. Si están limitando el contacto, pide la razón por escrito. Si no viven juntos, DCS debe informarte por lo menos cada 30 días. Puedes preguntar: “¿Qué han hecho este mes para que vivamos juntos, o con familiares?”",
         ifIgnored: "Ask your lawyer to bring it to the judge. A judge can order sibling visits when it is safe.",
         ifIgnored_es: "Pídele a tu abogado/a que se lo lleve al juez. Un juez puede ordenar visitas entre hermanos cuando es seguro.",
       },
@@ -266,7 +266,7 @@ export const RIGHTS: Right[] = [
     id: "health",
     title: "Health Care & Your Medicines",
     title_es: "Atención médica y tus medicinas",
-    citation: "A.R.S. §8-529(A)(21)–(23)",
+    citation: "A.R.S. §8-529(A)(21)–(23), (B)(5)",
     tiers: {
       "10-12": {
         plain: "You can see a doctor, a dentist, and a counselor when you need to. You can ask what your medicine is for. You should not be given medicine you don't need.",
@@ -279,8 +279,8 @@ export const RIGHTS: Right[] = [
         ifIgnored_es: "Díselo a otro adulto de confianza, como la enfermera de la escuela, tu abogado/a o tu GAL. Pueden ayudarte a ver a un doctor.",
       },
       "13-15": {
-        plain: "You have the right to medical care, dental care, and mental health care like counseling. You also have the right not to be given medicine you don't need, or too much medicine. You can ask questions about any medicine you take.",
-        plain_es: "Tienes derecho a atención médica, dental y de salud mental, como la consejería. También tienes derecho a que no te den medicina que no necesitas, ni demasiada medicina. Puedes hacer preguntas sobre cualquier medicina que tomas.",
+        plain: "You have the right to medical care, dental care, and mental health care like counseling. You also have the right not to be given medicine you don't need, or too much medicine. You can ask questions about any medicine you take. If you are 14 or older, you can also ask for a court hearing. A judge can decide if you are able to agree to your own care for an illness or other physical problem. Ask your lawyer how.",
+        plain_es: "Tienes derecho a atención médica, dental y de salud mental, como la consejería. También tienes derecho a que no te den medicina que no necesitas, ni demasiada medicina. Puedes hacer preguntas sobre cualquier medicina que tomas. Si tienes 14 años o más, también puedes pedir una audiencia en la corte. Un juez puede decidir si tú puedes aceptar tu propia atención médica por una enfermedad u otro problema físico. Pregúntale a tu abogado/a cómo.",
         example: "Ask: “What is this medicine for? What are the side effects? How long will I take it?”",
         example_es: "Pregunta: “¿Para qué es esta medicina? ¿Qué efectos secundarios tiene? ¿Por cuánto tiempo la voy a tomar?”",
         howToAsk: "Tell your caregiver or caseworker what you need: “I'd like to see a counselor,” or “My tooth hurts.” At the doctor, you can ask to talk alone for part of the visit.",
@@ -289,8 +289,8 @@ export const RIGHTS: Right[] = [
         ifIgnored_es: "Díselo a tu abogado/a. Si una medicina te hace sentir mal, díselo al doctor y a tu trabajador/a de casos, y pide que la revisen. No dejes una medicina por tu cuenta — pregúntale primero al doctor.",
       },
       "16-17": {
-        plain: "You have the right to medical, dental, and mental health care, and not to be given medicine you don't need. You can ask what each medicine is for and what your other choices are. When you leave care, you should get your health records.",
-        plain_es: "Tienes derecho a atención médica, dental y de salud mental, y a que no te den medicina que no necesitas. Puedes preguntar para qué es cada medicina y qué otras opciones tienes. Cuando salgas del cuidado, debes recibir tus expedientes de salud.",
+        plain: "You have the right to medical, dental, and mental health care, and not to be given medicine you don't need. You can ask what each medicine is for and what your other choices are. You can also ask for a court hearing, so a judge can decide if you are able to agree to your own care for an illness or other physical problem. Your lawyer can help you ask. When you leave care, you should get your health records.",
+        plain_es: "Tienes derecho a atención médica, dental y de salud mental, y a que no te den medicina que no necesitas. Puedes preguntar para qué es cada medicina y qué otras opciones tienes. También puedes pedir una audiencia en la corte, para que un juez decida si tú puedes aceptar tu propia atención médica por una enfermedad u otro problema físico. Tu abogado/a te puede ayudar a pedirla. Cuando salgas del cuidado, debes recibir tus expedientes de salud.",
         example: "Keep a list on your phone: your doctors, your medicines and doses, your allergies, and your shots.",
         example_es: "Guarda una lista en tu teléfono: tus doctores, tus medicinas y dosis, tus alergias y tus vacunas.",
         howToAsk: "Ask your caseworker: “Can I get a copy of my health records and my shot record?” Ask the doctor to explain things to you, not just to the adult with you.",
@@ -314,7 +314,7 @@ export const RIGHTS: Right[] = [
     id: "belongings",
     title: "Your Clothes, Belongings & Papers",
     title_es: "Tu ropa, tus cosas y tus papeles",
-    citation: "A.R.S. §8-529(A)(11)–(13), (B)(6), (7)",
+    citation: "A.R.S. §8-529(A)(11)–(13), (B)(6), (7) · §8-514.06(E) · §8-530.10",
     tiers: {
       "10-12": {
         plain: "You have the right to clothes that fit you and keep you warm or cool. You can have your own things, like toys, photos, and books, and a place to keep them. If you move, your things should come with you.",
@@ -327,8 +327,8 @@ export const RIGHTS: Right[] = [
         ifIgnored_es: "Si algo tuyo se quedó atrás, dile a tu trabajador/a de casos qué es y dónde está. Tu abogado/a o tu GAL también pueden ayudarte a pedirlo.",
       },
       "13-15": {
-        plain: "You have the right to clothes that fit, your own belongings, and a space to store them. Your caregiver can set fair limits, but your things are yours. When you move, you should be able to bring them.",
-        plain_es: "Tienes derecho a ropa que te quede bien, a tus propias cosas y a un espacio para guardarlas. La persona que te cuida puede poner límites justos, pero tus cosas son tuyas. Cuando te mudas, debes poder llevarlas.",
+        plain: "You have the right to clothes that fit, your own belongings, and a space to store them. Your caregiver can set fair limits, but your things are yours. When you move, you should be able to bring them. If you are 14 or older, you can also ask DCS in writing for your Social Security card. DCS must give it to you within 120 days.",
+        plain_es: "Tienes derecho a ropa que te quede bien, a tus propias cosas y a un espacio para guardarlas. La persona que te cuida puede poner límites justos, pero tus cosas son tuyas. Cuando te mudas, debes poder llevarlas. Si tienes 14 años o más, también puedes pedirle a DCS por escrito tu tarjeta de Seguro Social. DCS debe dártela en un plazo de 120 días.",
         example: "Make a list of the things that matter most to you, and take photos of them. That helps if something goes missing in a move.",
         example_es: "Haz una lista de las cosas que más te importan y tómales fotos. Eso ayuda si algo se pierde en una mudanza.",
         howToAsk: "Before a move, tell your caseworker: “I need time to pack, and I want to bring all my things.” If something is missing after, ask: “Who can go get it, and when?”",
@@ -337,8 +337,8 @@ export const RIGHTS: Right[] = [
         ifIgnored_es: "Dile a tu abogado/a qué falta y dónde lo tenías la última vez. Si tu trabajador/a de casos no responde, pide hablar con su supervisor.",
       },
       "16-17": {
-        plain: "You have the right to your own clothes and belongings, and to bring them when you move. You can also ask for help getting your important papers: your birth certificate, Social Security card, and a state ID or driver's license.",
-        plain_es: "Tienes derecho a tu propia ropa y tus cosas, y a llevarlas cuando te mudas. También puedes pedir ayuda para conseguir tus papeles importantes: tu acta de nacimiento, tu tarjeta de Seguro Social y una identificación estatal o licencia de conducir.",
+        plain: "You have the right to your own clothes and belongings, and to bring them when you move. You can also ask for help getting your important papers: your birth certificate, Social Security card, and a state ID or driver's license. If you ask DCS in writing for your Social Security card, it must give it to you within 120 days. Ask if DCS froze your credit, too. A freeze helps stop people from borrowing money in your name. Once you are 16, you choose to keep it or take it off.",
+        plain_es: "Tienes derecho a tu propia ropa y tus cosas, y a llevarlas cuando te mudas. También puedes pedir ayuda para conseguir tus papeles importantes: tu acta de nacimiento, tu tarjeta de Seguro Social y una identificación estatal o licencia de conducir. Si le pides a DCS por escrito tu tarjeta de Seguro Social, debe dártela en un plazo de 120 días. Pregunta también si DCS congeló tu crédito. Un congelamiento ayuda a evitar que alguien pida dinero prestado en tu nombre. Desde los 16, tú decides si lo dejas o lo quitas.",
         example: "You will need these papers to get a job, open a bank account, or sign up for college. It is easier to get them now than after you leave care.",
         example_es: "Vas a necesitar estos papeles para conseguir trabajo, abrir una cuenta de banco o inscribirte en la universidad. Es más fácil conseguirlos ahora que después de salir del cuidado.",
         howToAsk: "Ask your caseworker: “Which of my papers do you have, and how do I get the ones that are missing?” Keep copies or photos somewhere safe.",
@@ -471,8 +471,8 @@ export const RIGHTS: Right[] = [
         ifIgnored_es: "Dile a tu abogado/a, a tu GAL o a un adulto de confianza lo que pasó. Está bien pedir tiempo en privado — no es mala educación.",
       },
       "13-15": {
-        plain: "You can ask to speak privately with your caseworker and your lawyer. You should also have their phone numbers. Your records are supposed to be kept private and shared only with people who need them for your care.",
-        plain_es: "Puedes pedir hablar en privado con tu trabajador/a de casos y tu abogado/a. También debes tener sus números de teléfono. Tus expedientes deben mantenerse privados y compartirse solo con las personas que los necesitan para cuidarte.",
+        plain: "You can ask to speak privately with your caseworker and your lawyer. You should also have their phone numbers. Your records are supposed to be kept private and only talked about for your care. But the law lets your foster parent see all of your records.",
+        plain_es: "Puedes pedir hablar en privado con tu trabajador/a de casos y tu abogado/a. También debes tener sus números de teléfono. Tus expedientes deben mantenerse privados y solo se debe hablar de ellos para cuidarte. Pero la ley permite que tu padre o madre de crianza vea todos tus expedientes.",
         example: "If you don't feel okay speaking freely, ask: “Can we find a private time and place to talk?”",
         example_es: "Si no te sientes bien hablando con libertad, pregunta: “¿Podemos buscar un momento y un lugar privado para hablar?”",
         howToAsk: "Say: “Can we find a private time and place to talk?” You can also ask your lawyer to call you directly.",
@@ -481,8 +481,8 @@ export const RIGHTS: Right[] = [
         ifIgnored_es: "Díselo a tu abogado/a. Lo que le dices en privado a tu abogado/a está protegido por la ley. Un GAL es distinto — pregúntale qué va a compartir con el juez.",
       },
       "16-17": {
-        plain: "You can ask for private calls and meetings with your lawyer and your caseworker. If someone keeps getting in the way of that, you can speak up.",
-        plain_es: "Puedes pedir llamadas y reuniones privadas con tu abogado/a y tu trabajador/a de casos. Si alguien sigue impidiéndolo, puedes decirlo.",
+        plain: "You can ask for private calls and meetings with your lawyer and your caseworker. If someone keeps getting in the way of that, you can speak up. Your records are private, but the law lets your foster parent see all of them. If there is something you don't want shared, talk to your lawyer about it first.",
+        plain_es: "Puedes pedir llamadas y reuniones privadas con tu abogado/a y tu trabajador/a de casos. Si alguien sigue impidiéndolo, puedes decirlo. Tus expedientes son privados, pero la ley permite que tu padre o madre de crianza los vea todos. Si hay algo que no quieres que se comparta, habla primero con tu abogado/a.",
         example: "If it keeps happening, follow the steps at the bottom of this page, one at a time.",
         example_es: "Si sigue pasando, sigue los pasos que están al final de esta página, uno por uno.",
         howToAsk: "Ask for private meeting times in writing (a text or email) so you have a record. Ask your lawyer to call you directly, not through someone else.",
@@ -509,8 +509,8 @@ export const RIGHTS: Right[] = [
     citation: "A.R.S. §8-529(A)(5), (24), (29), (D)",
     tiers: {
       "10-12": {
-        plain: "You can tell an adult when something is wrong. You should not get in trouble for telling. You can also ask why you are in foster care, and why you are moving if you have to change homes.",
-        plain_es: "Puedes decirle a un adulto cuando algo está mal. No deben castigarte por decirlo. También puedes preguntar por qué estás en cuidado de crianza, y por qué te mudas si tienes que cambiar de hogar.",
+        plain: "You can tell an adult when something is wrong. You should not get in trouble for telling. The grown-ups you live with are not allowed to get back at you for it. You can also ask why you are in foster care, and why you are moving if you have to change homes.",
+        plain_es: "Puedes decirle a un adulto cuando algo está mal. No deben castigarte por decirlo. Los adultos con quienes vives no pueden desquitarse contigo por eso. También puedes preguntar por qué estás en cuidado de crianza, y por qué te mudas si tienes que cambiar de hogar.",
         example: "You can ask: “Why am I moving? Where am I going? Can I say goodbye to my friends?”",
         example_es: "Puedes preguntar: “¿Por qué me mudo? ¿A dónde voy? ¿Puedo despedirme de mis amigos?”",
         howToAsk: "Pick an adult you trust and say: “Something is wrong and I need help.” If you don't understand an answer, you can say: “Can you explain that again?”",
@@ -519,8 +519,8 @@ export const RIGHTS: Right[] = [
         ifIgnored_es: "Díselo a otro adulto — tu abogado/a o GAL, un maestro o un consejero de la escuela. Sigue diciéndolo hasta que alguien te ayude. Pedir ayuda nunca está mal.",
       },
       "13-15": {
-        plain: "You have the right to speak up when your rights aren't respected, without being punished, threatened, or treated worse for it. You also have the right to know why you are in foster care and what is going to happen next — including why you are being moved.",
-        plain_es: "Tienes derecho a decirlo cuando no respetan tus derechos, sin que te castiguen, te amenacen o te traten peor por eso. También tienes derecho a saber por qué estás en cuidado de crianza y qué va a pasar después — incluyendo por qué te van a mudar.",
+        plain: "You have the right to speak up when your rights aren't respected, without being punished, threatened, or treated worse for it. The people who take care of you can't have you moved, cut your visits, or take away activities because you made an honest report. You also have the right to know why you are in foster care and what is going to happen next — including why you are being moved.",
+        plain_es: "Tienes derecho a decirlo cuando no respetan tus derechos, sin que te castiguen, te amenacen o te traten peor por eso. Las personas que te cuidan no pueden hacer que te muevan, quitarte visitas ni quitarte actividades porque hiciste un reporte honesto. También tienes derecho a saber por qué estás en cuidado de crianza y qué va a pasar después — incluyendo por qué te van a mudar.",
         example: "If you are told you are moving, ask: “Why? When? Where? Can I stay at my school and keep my visits?”",
         example_es: "Si te dicen que te vas a mudar, pregunta: “¿Por qué? ¿Cuándo? ¿A dónde? ¿Puedo seguir en mi escuela y con mis visitas?”",
         howToAsk: "Start with your caseworker. Say what happened, when, and what you want to change. Writing it down first can help. The steps at the bottom of this page show who to go to next.",
@@ -529,8 +529,8 @@ export const RIGHTS: Right[] = [
         ifIgnored_es: "Díselo a tu abogado/a. Si alguien te castiga por decir lo que pasa, eso también lo puedes reportar. No hiciste nada malo al preguntar.",
       },
       "16-17": {
-        plain: "You can make a complaint about your care without being punished or threatened for it. You have the right to know what is happening in your case and why, including the reason for a move. You can also ask for a written copy of your rights.",
-        plain_es: "Puedes presentar una queja sobre tu cuidado sin que te castiguen ni te amenacen por eso. Tienes derecho a saber qué está pasando en tu caso y por qué, incluyendo la razón de una mudanza. También puedes pedir una copia escrita de tus derechos.",
+        plain: "You can make a complaint about your care without being punished or threatened for it. Arizona law spells this out. Your caregivers, and people who work at your home, can't have you moved, cut your visits or services, punish you, or write false reports about you because you made an honest complaint. You have the right to know what is happening in your case and why, including the reason for a move. You can also ask for a written copy of your rights.",
+        plain_es: "Puedes presentar una queja sobre tu cuidado sin que te castiguen ni te amenacen por eso. La ley de Arizona lo dice claro. Las personas que te cuidan, y las que trabajan en tu hogar, no pueden hacer que te muevan, quitarte visitas o servicios, castigarte ni escribir reportes falsos sobre ti porque presentaste una queja honesta. Tienes derecho a saber qué está pasando en tu caso y por qué, incluyendo la razón de una mudanza. También puedes pedir una copia escrita de tus derechos.",
         example: "Keep notes: what happened, the date, who you told, and what they said. Notes make a complaint harder to brush off.",
         example_es: "Lleva notas: qué pasó, la fecha, a quién se lo dijiste y qué te contestó. Con notas es más difícil que ignoren una queja.",
         howToAsk: "Put it in writing: “I am making a complaint about ___. I'd like an answer by ___.” If you don't agree with a move, tell your lawyer right away — before the move if you can.",

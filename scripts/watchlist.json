@@ -5,30 +5,72 @@
     {
       "section": "8-529",
       "title": "Children in foster care; rights",
-      "affectedFiles": ["web/src/data/rights.ts", "server/src/data/rights.ts"],
+      "affectedFiles": [
+        "web/src/data/rights.ts",
+        "web/src/data/questions.ts"
+      ],
       "checkFrequency": "quarterly",
-      "lookupUrl": "https://www.azleg.gov/arsDetail/?title=8"
+      "lookupUrl": "https://www.azleg.gov/ars/8/00529.htm"
     },
     {
       "section": "8-514.06",
-      "title": "Identity document fee waivers for foster youth",
-      "affectedFiles": ["web/src/data/docs.ts"],
+      "title": "Birth certificate, ID, shot records, and Social Security card for youth in care",
+      "affectedFiles": [
+        "web/src/data/docs.ts",
+        "web/src/data/rights.ts",
+        "web/src/data/questions.ts"
+      ],
       "checkFrequency": "quarterly",
-      "lookupUrl": "https://www.azleg.gov/arsDetail/?title=8"
+      "lookupUrl": "https://www.azleg.gov/ars/8/00514-06.htm"
     },
     {
-      "section": "8-521",
-      "title": "Extended foster care; eligibility",
-      "affectedFiles": ["web/src/app/[lang]/future/page.tsx"],
+      "section": "8-521.02",
+      "title": "Extended foster care; who can join and what they must do",
+      "affectedFiles": [
+        "web/src/data/questions.ts",
+        "web/src/data/future.ts"
+      ],
       "checkFrequency": "quarterly",
-      "lookupUrl": "https://www.azleg.gov/arsDetail/?title=8"
+      "lookupUrl": "https://www.azleg.gov/ars/8/00521-02.htm"
     },
     {
-      "section": "15-825",
+      "section": "8-530.04",
       "title": "School stability for foster youth",
-      "affectedFiles": [],
+      "affectedFiles": [
+        "web/src/data/rights.ts",
+        "web/src/data/questions.ts"
+      ],
       "checkFrequency": "quarterly",
-      "lookupUrl": "https://www.azleg.gov/arsDetail/?title=15"
+      "lookupUrl": "https://www.azleg.gov/ars/8/00530-04.htm"
+    },
+    {
+      "section": "8-530.10",
+      "title": "Credit freeze for children in DCS care",
+      "affectedFiles": [
+        "web/src/data/questions.ts",
+        "web/src/data/rights.ts"
+      ],
+      "checkFrequency": "quarterly",
+      "lookupUrl": "https://www.azleg.gov/ars/8/00530-10.htm"
+    },
+    {
+      "section": "8-221",
+      "title": "Lawyers and guardians ad litem for children",
+      "affectedFiles": [
+        "web/src/data/court.ts",
+        "web/src/data/questions.ts"
+      ],
+      "checkFrequency": "quarterly",
+      "lookupUrl": "https://www.azleg.gov/ars/8/00221.htm"
+    },
+    {
+      "section": "28-3165",
+      "title": "Free state ID card for children in DCS custody",
+      "affectedFiles": [
+        "web/src/data/docs.ts"
+      ],
+      "checkFrequency": "quarterly",
+      "lookupUrl": "https://www.azleg.gov/ars/28/03165.htm"
     }
   ],
   "federalStatutes": [
@@ -45,7 +87,9 @@
       "name": "ETV Application Deadline",
       "date": "07-31",
       "description": "Education and Training Voucher annual application deadline via Arizona's Children Association",
-      "affectedFiles": ["server/src/data/resources.ts"],
+      "affectedFiles": [
+        "server/src/data/resources.ts"
+      ],
       "reminderDaysBefore": 60
     }
   ]
