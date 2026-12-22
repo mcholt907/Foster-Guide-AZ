@@ -350,7 +350,7 @@ export const FUTURE_BANDS: Record<TeenBand, FutureBandContent> = {
       },
       {
         who: { en: "2-1-1 Arizona (call 2-1-1)", es: "2-1-1 Arizona (llama al 2-1-1)" },
-        why: { en: "For housing, food, and other help near you, any time.", es: "Para vivienda, comida y otra ayuda cerca de ti, a cualquier hora." },
+        why: { en: "For housing, food, and other help near you. Open 9 a.m. to 7 p.m. every day.", es: "Para vivienda, comida y otra ayuda cerca de ti. Abierto de 9 a.m. a 7 p.m. todos los días." },
       },
       {
         who: { en: "Your school's financial aid office", es: "La oficina de ayuda financiera de tu escuela" },

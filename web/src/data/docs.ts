@@ -43,13 +43,13 @@ export const IMPORTANT_DOCS: readonly ImportantDoc[] = [
     why: "Needed for jobs, benefits, and your state ID. Your number may already be in your DCS file.",
     why_es: "Necesaria para empleos, beneficios y tu identificación estatal. Tu número puede estar ya en tu expediente de DCS.",
     steps: [
-      "Ask your caseworker for your Social Security number — it should be in your case file.",
+      "Ask your caseworker for your card and your number. If you are 14 or older and in DCS custody, ask for the card in writing. DCS must give it to you within 120 days (A.R.S. §8-514.06).",
       "To get a physical replacement card, go to ssa.gov or call 1-800-772-1213.",
       "Bring one original paper that shows who you are, like a state ID. No ID yet? Ask if your school ID or health insurance card will work. A birth certificate does not count for this. Your caseworker can help.",
       "Replacement cards are free — you can get up to 3 per year.",
     ],
     steps_es: [
-      "Pídele a tu trabajador/a de casos tu número de Seguro Social — debe estar en tu expediente.",
+      "Pídele a tu trabajador/a de casos tu tarjeta y tu número. Si tienes 14 años o más y estás bajo la custodia de DCS, pide la tarjeta por escrito. DCS debe dártela en un plazo de 120 días (A.R.S. §8-514.06).",
       "Para obtener una tarjeta de reemplazo, ve a ssa.gov o llama al 1-800-772-1213.",
       "Lleva un documento original que muestre quién eres, como una identificación estatal. ¿Todavía no tienes una? Pregunta si aceptan tu identificación de la escuela o tu tarjeta de seguro médico. El acta de nacimiento no sirve para esto. Tu trabajador/a de casos te puede ayudar.",
       "Las tarjetas de reemplazo son gratis — puedes obtener hasta 3 por año.",
