@@ -10,12 +10,12 @@ const COPY = {
   en: {
     title: "Get Started",
     description:
-      "Pick your age and county so FosterHub AZ can show what fits you. No sign-up, and nothing leaves your device.",
+      "Pick your age so FosterHub AZ can show what fits you. No sign-up, and nothing leaves your device.",
   },
   es: {
     title: "Empezar",
     description:
-      "Elige tu edad y tu condado para que FosterHub AZ te muestre lo que te sirve. Sin registrarte, y nada sale de tu dispositivo.",
+      "Elige tu edad para que FosterHub AZ te muestre lo que te sirve. Sin registrarte, y nada sale de tu dispositivo.",
   },
 } as const;
 
