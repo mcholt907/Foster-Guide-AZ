@@ -1,10 +1,12 @@
 # Repository Guidelines
 
+`CLAUDE.md` has the full project rules: content, privacy, age bands, design, and how much to test. Read it before changing `web/`.
+
 ## Project Structure & Module Organization
 This repository contains three TypeScript apps plus shared content tooling:
 - `web/`: Next.js 16 production PWA (primary codebase).
-- `server/`: Express + RAG backend reference (Vitest-enabled).
-- `app/`: Vite React prototype/reference UI.
+- `server/`: retired Express + RAG backend, kept for reference (Vitest-enabled).
+- `app/`: retired Vite React prototype, kept for reference.
 - `scripts/`: content validation, freshness, and legislation checks.
 - `docs/`: generated reports and planning notes.
 - `Context/`: product and research source material.
@@ -15,11 +17,13 @@ Prefer making new product changes in `web/src/` unless a task explicitly targets
 Run commands from each app directory.
 - `cd web && npm run dev` — start Next.js dev server (`localhost:3000`).
 - `cd web && npm run build` — production build/type checks for web.
+- `cd web && npm test` — unit tests (Vitest).
+- `cd web && npm run test:e2e` — browser tests (Playwright); does its own build.
 - `cd server && npm run dev` — run backend with `tsx watch`.
 - `cd server && npm run test` — run backend unit tests (Vitest).
 - `cd app && npm run dev` — start Vite prototype locally.
-- `npx ts-node scripts/validate-content.ts` — validate links, phones, citations.
-- `npx ts-node scripts/check-staleness.ts` — detect stale content by SLA rules.
+- `npx tsx scripts/validate-content.ts` — validate links, phones, citations.
+- `npx tsx scripts/check-staleness.ts` — detect stale content by SLA rules.
 
 ## Coding Style & Naming Conventions
 - Language: TypeScript across all apps.
@@ -29,8 +33,8 @@ Run commands from each app directory.
 - Keep copy plain-language and youth-facing; update EN/ES strings together where applicable.
 
 ## Testing Guidelines
-- Framework: Vitest in `server/src/**` (`*.test.ts`).
-- Add or update tests when changing server middleware, routes, types, or RAG logic.
+- `web/tests/unit` (Vitest) and `web/tests/e2e` (Playwright) cover the live site; `server/src/**/*.test.ts` covers the retired backend.
+- Add or update tests when changing behavior in `web/src`.
 - For content changes, run validation scripts in `scripts/` and update affected report docs when needed.
 
 ## Commit & Pull Request Guidelines
