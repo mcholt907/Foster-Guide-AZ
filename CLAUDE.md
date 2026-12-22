@@ -54,7 +54,7 @@ npx tsx scripts/check-staleness.ts
 
 - **Language:** plain words, youth voice, 6th-grade reading level at most. Speak to "you". Spell out acronyms (EFC, ETV) on first use. No legal jargon or corporate-speak, such as "Command Center". Use "Your", not "My".
 - **English and Spanish change together.** In Spanish, foster care is "cuidado de crianza", never "adoptivo"; a test enforces it.
-- **Dates:** entries in `resources.ts`, `constants.ts`, and `docs.ts` carry `lastVerified` (`YYYY-MM-DD`). Set it to today when you add or edit an entry. `questions.ts` has no such date, so check its phone numbers by hand.
+- **Dates:** entries in `resources.ts`, `constants.ts`, and `docs.ts` carry `lastVerified` (`YYYY-MM-DD`). Set it to today only when you checked the entry against its source. A wording-only edit keeps the old date. `questions.ts` has no such date, so check its phone numbers by hand.
 - **Phone numbers:** a wrong one must never ship. Add any number found to be wrong to `KNOWN_BAD_PHONES` in both `web/tests/unit/helpers.ts` and `scripts/validate-content.ts`. The crisis call and text buttons read from `CRISIS_PINS` in `constants.ts`.
 - **Privacy:** zero PII, no sign-up, no analytics SDKs. Preferences live in `localStorage` only.
 

@@ -24,8 +24,8 @@ Copy the shape of a nearby entry; the types are in the same file. `server/src/da
 
 - 10-12: 4th grade at most, short sentences, no unexplained acronyms
 - 13-15: 6th grade at most, plain language
-- 16-17: plain English, define any term on first use
-- 18-21: complete information, including program names and phone numbers
+- 16-17: 6th grade at most, define any term on first use
+- 18-21: 6th grade at most, with complete information, including program names and phone numbers
 
 ## Age bands
 
