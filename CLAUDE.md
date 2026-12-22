@@ -86,7 +86,7 @@ npx tsx scripts/check-staleness.ts
 ## Design
 
 - **Colors:** teal `#2A7F8E`, navy `#1B3A5C`, amber `#D97706`, warm off-white background `#F5F2EE`. Never use red, bright yellow, pure black backgrounds, or neon.
-- **Type:** the brand spec is serif headings with a humanist sans body, but every live page uses sans headings. Match the page you're on. Logo: house with an amber heart on rounded teal (`public/icons/icon-192.svg`).
+- **Type:** sans headings and body, no serif. Logo: house with an amber heart on rounded teal (`public/icons/icon-192.svg`).
 - **Teen pages:** small emerald uppercase kicker, large title, intro with a `border-l-[3px]` rule, master-detail layout with themed cards, dark navy `#1a2f44` tip sidebars, icons at `strokeWidth={2.25}`.
 - **10-12 pages:** CSS-only motion on Home. Rights and Future use the `ScreenHero` teal-to-navy banner and end with `SafeNotice`.
 - **Cards:** soft `shadow-*`, not `ring-1 ring-black/5`. Stacked inner cards use `ring-slate-200`.
