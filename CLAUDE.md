@@ -38,7 +38,7 @@ npm run build      # type-check + production build
 npm run test:e2e   # browser tests, about a minute; does its own build on port 3410
 ```
 
-- Run the production build before pushing any TypeScript change, and before committing a multi-file refactor. `npm run test:e2e` counts as that build. Run it when pages, navigation, or crisis links change.
+- Run the production build before pushing any TypeScript change except a wording-only edit (text inside existing strings), and before committing a multi-file refactor. `npm run test:e2e` counts as that build. Run it when pages, navigation, or crisis links change.
 - Browser tests need Chromium: `npx playwright install chromium`, or set `PLAYWRIGHT_CHROMIUM_EXECUTABLE`. Set `E2E_BASE_URL` to test a server that's already running.
 - Start dev servers so they outlive the command that launched them, and confirm the server responds before saying it's running.
 - My computer runs Windows, so watch path translation in bash there. A newly installed CLI may need a new shell. Cloud sessions run Linux.
