@@ -96,7 +96,7 @@ npx tsx scripts/check-staleness.ts
 ## Git and PRs
 
 - Default flow: build, group related changes into logical commits, push, open a PR with `gh`, and turn on squash auto-merge without asking again. The `/pr` skill does this. Write the PR description yourself; never wait on me for it.
-- Validate YAML, especially GitHub Actions workflows, before committing. Watch for stray closing tags from generated content.
+- Validate YAML, especially GitHub Actions workflows, before committing.
 - After a major architecture change, update this file and any design doc it affects.
-- The re-verify and ingest workflows open pull requests that change links and phone numbers. A person reviews those: never auto-merge them, and never let a workflow push content data to `master`.
+- The re-verify workflow opens pull requests that update links and `lastVerified` dates, never phone numbers. The ingest workflow opens pull requests that can change phone numbers too. A person reviews both: never auto-merge them, and never let a workflow push content data to `master`.
 - Saving a reviewed report as `docs/revalidation-report-reviewed.md` makes the Tuesday ingest workflow apply it.
