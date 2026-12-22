@@ -59,8 +59,8 @@ export const QUESTIONS: QAEntry[] = [
       es: "¿Qué derechos tengo en el cuidado de crianza?",
     },
     answer: {
-      en: "Arizona law (A.R.S. §8-529) gives you specific legal rights in foster care. These aren't just rules on paper — they're guarantees that belong to you. Some of the most important ones: you have the right to be treated with respect, to know what's in your case plan, to see your siblings (unless a judge says otherwise), and to keep your personal belongings. If you ever feel like one of your rights is being ignored, you don't have to stay quiet. You can tell your caseworker, then their supervisor, and then the DCS ombudsman if needed.",
-      es: "La ley de Arizona (A.R.S. §8-529) te otorga derechos legales específicos en el cuidado de crianza. Estos no son solo reglas en papel — son garantías que te pertenecen. Algunos de los más importantes: tienes derecho a ser tratado/a con respeto, a saber qué hay en tu plan de caso, a ver a tus hermanos (a menos que un juez diga lo contrario) y a conservar tus pertenencias. Si sientes que alguno de tus derechos está siendo ignorado, no tienes que quedarte callado/a.",
+      en: "Arizona law gives you rights in foster care (A.R.S. §8-529). They are not just rules on paper. They belong to you. Here are some of the big ones:\n\n• To be treated with respect\n• To know what is in your case plan\n• To see your brothers and sisters, unless a judge says no\n• To keep your own things\n\nIs someone ignoring your rights? You don't have to stay quiet. Tell your caseworker first. If that doesn't help, tell their supervisor. Still need help? Go to the ombudsman at the Department of Child Safety (DCS). That office looks into complaints about DCS.",
+      es: "La ley de Arizona te da derechos en el cuidado de crianza (A.R.S. §8-529). No son solo reglas en un papel. Son tuyos. Estos son algunos de los más importantes:\n\n• Que te traten con respeto\n• Saber qué hay en tu plan de caso\n• Ver a tus hermanos, a menos que un juez diga que no\n• Quedarte con tus cosas\n\n¿Alguien ignora tus derechos? No tienes que quedarte callado/a. Díselo primero a tu trabajador/a de casos. Si eso no ayuda, díselo a su supervisor/a. ¿Todavía necesitas ayuda? Ve con el ombudsman (defensor) del Departamento de Seguridad Infantil (DCS). Esa oficina revisa las quejas sobre DCS.",
     },
     answer1012: {
       en: "You have special rights that protect you while you're in foster care. The law says you should be treated nicely, you can see your brothers and sisters, you can keep your stuff, and you get to know what's happening with your case. If something doesn't feel right, you can tell a grown-up you trust — like your caseworker, a teacher, or your lawyer.",
@@ -83,7 +83,7 @@ export const QUESTIONS: QAEntry[] = [
       es: "¿Puedo ver a mis hermanos y hermanas?",
     },
     answer: {
-      en: "Yes — you have the right to stay in contact with your siblings. DCS is supposed to place you with your brothers and sisters when possible, or make sure you can visit if you're in different homes. If you are under 18 and don't live together, DCS must update you at least every 30 days on its work to place you together or with relatives. If you're not getting visits with your siblings, tell your caseworker or your attorney. A judge can also order sibling visits.",
+      en: "Yes — you have the right to stay in contact with your siblings. DCS is supposed to place you with your brothers and sisters when possible, or make sure you can visit if you're in different homes. If you are under 18 and don't live together, DCS must update you at least every 30 days on its work to place you together or with relatives. If you're not getting visits with your siblings, tell your caseworker or your lawyer. A judge can also order sibling visits.",
       es: "Sí — tienes derecho a mantenerte en contacto con tus hermanos. DCS debe colocarte con tus hermanos cuando sea posible, o asegurarse de que puedas visitarlos si están en hogares diferentes. Si tienes menos de 18 años y no viven juntos, DCS debe informarte por lo menos cada 30 días sobre lo que está haciendo para que vivan juntos o con familiares. Si no estás teniendo visitas con tus hermanos, habla con tu trabajador/a de casos o tu abogado/a. Un juez también puede ordenar visitas entre hermanos.",
     },
     answer1012: {
@@ -153,8 +153,8 @@ export const QUESTIONS: QAEntry[] = [
       es: "¿Me pueden quitar el teléfono u otras cosas?",
     },
     answer: {
-      en: "Your personal belongings are yours. In most cases, your phone and other things shouldn't be taken away from you as punishment. Your caregivers can set reasonable house rules about when or where you use your phone, but taking it away permanently isn't okay. If you feel like your things are being taken unfairly, you can talk to your caseworker or call the DCS ombudsman at 1-877-527-0765.",
-      es: "Tus pertenencias personales son tuyas. En la mayoría de los casos, no deberían quitarte el teléfono u otras cosas como castigo. Tus cuidadores pueden establecer reglas razonables sobre cuándo usas tu teléfono, pero quitártelo permanentemente no está bien. Si sientes que te están quitando cosas injustamente, habla con tu trabajador/a de casos.",
+      en: "Your things belong to you. Most of the time, your phone and other things should not be taken away to punish you. Your caregivers can set fair house rules about when and where you use your phone. But taking it away for good is not okay.\n\nDo you feel like your things are being taken unfairly? Talk to your caseworker. You can also call the ombudsman at the Department of Child Safety (DCS) at 1-877-527-0765. That office looks into complaints about DCS.",
+      es: "Tus cosas son tuyas. La mayoría de las veces, no deben quitarte el teléfono ni otras cosas como castigo. Las personas que te cuidan pueden poner reglas justas sobre cuándo y dónde usas tu teléfono. Pero quitártelo para siempre no está bien.\n\n¿Sientes que te quitan tus cosas injustamente? Habla con tu trabajador/a de casos. También puedes llamar al ombudsman (defensor) del Departamento de Seguridad Infantil (DCS) al 1-877-527-0765. Esa oficina revisa las quejas sobre DCS.",
     },
     keywords: {
       en: ["phone", "cell phone", "my stuff", "my things", "belongings", "took my phone", "take my stuff", "clothes", "toys", "tablet", "punishment", "grounded", "confiscate"],
@@ -173,7 +173,7 @@ export const QUESTIONS: QAEntry[] = [
       es: "¿Puedo leer mi propio expediente de caso?",
     },
     answer: {
-      en: "Yes. You have the right to know what's in your case file. You can ask your caseworker to review your records. If you're 18 or older, you can request your records directly from DCS. Your attorney can also help you access your file — that's part of what they're there for.",
+      en: "Yes. You have the right to know what's in your case file. You can ask your caseworker to review your records. If you're 18 or older, you can request your records directly from DCS. Your lawyer can also help you access your file — that's part of what they're there for.",
       es: "Sí. Tienes derecho a saber qué hay en tu expediente de caso. Puedes pedirle a tu trabajador/a de casos que te deje revisar tus registros. Si tienes 18 años o más, puedes solicitar tus registros directamente a DCS. Tu abogado/a también puede ayudarte a acceder a tu expediente.",
     },
     keywords: {
@@ -213,7 +213,7 @@ export const QUESTIONS: QAEntry[] = [
       es: "¿Qué hago si están ignorando mis derechos?",
     },
     answer: {
-      en: "You have options — and you don't have to just accept it. Start by telling your caseworker directly. If that doesn't help, ask to speak to their supervisor. Still nothing? You can contact the DCS ombudsman at 1-877-527-0765 — their job is to help when DCS isn't doing right by you. You can also tell your attorney or your CASA volunteer. None of these people will get you in trouble for speaking up.",
+      en: "You have options — and you don't have to just accept it. Start by telling your caseworker directly. If that doesn't help, ask to speak to their supervisor. Still nothing? You can contact the DCS ombudsman at 1-877-527-0765 — their job is to help when DCS isn't doing right by you. You can also tell your lawyer or your CASA volunteer. None of these people will get you in trouble for speaking up.",
       es: "Tienes opciones — y no tienes que aceptarlo. Empieza diciéndole a tu trabajador/a de casos directamente. Si eso no ayuda, pide hablar con su supervisor/a. ¿Sigue sin haber cambios? Puedes contactar al defensor del pueblo de DCS al 1-877-527-0765 — su trabajo es ayudar cuando DCS no está haciendo lo correcto por ti.",
     },
     keywords: {
@@ -233,7 +233,7 @@ export const QUESTIONS: QAEntry[] = [
       es: "¿Tengo derecho a un abogado?",
     },
     answer: {
-      en: "Yes — you have the right to an attorney in your dependency case. If you don't know who your attorney is, ask your caseworker. Your lawyer is there to represent what you want, not just what adults think is best for you. They can speak for you in court and help you understand what's happening.",
+      en: "Yes — you have the right to a lawyer in your dependency case. If you don't know who your lawyer is, ask your caseworker. Your lawyer is there to represent what you want, not just what adults think is best for you. They can speak for you in court and help you understand what's happening.",
       es: "Sí — tienes derecho a un abogado/a en tu caso de dependencia. Si no sabes quién es tu abogado/a, pregúntale a tu trabajador/a de casos. Tu abogado/a está ahí para representar lo que tú quieres, no solo lo que los adultos creen que es mejor para ti.",
     },
     keywords: {
@@ -253,8 +253,8 @@ export const QUESTIONS: QAEntry[] = [
       es: "¿Pueden los adultos leer mi correo o mensajes?",
     },
     answer: {
-      en: "You have a right to privacy in your personal communications. Your caregivers generally shouldn't be reading your private messages or mail. There may be exceptions in specific placements with court-ordered restrictions, but those should be explained to you. If you feel like your privacy is being violated, you can bring it up with your caseworker or attorney.",
-      es: "Tienes derecho a la privacidad en tus comunicaciones personales. Tus cuidadores generalmente no deberían estar leyendo tus mensajes privados o correo. Si sientes que tu privacidad está siendo violada, puedes mencionárselo a tu trabajador/a de casos o abogado/a.",
+      en: "Most of the time, the adults who care for you should not read your mail or your private messages. Sometimes a judge or your caseworker sets limits. If that happens, someone should explain the limits to you.\n\nYou have the right to talk to your caseworker and your lawyer in private.\n\nDo you live in a group home? Staff can't listen in on your calls with your caseworker or your lawyer. With approval, they may ask you to open mail in front of them, to check for things that are not allowed.\n\nDoes something feel wrong? Tell your caseworker or your lawyer.",
+      es: "La mayoría de las veces, los adultos que te cuidan no deben leer tu correo ni tus mensajes privados. A veces un juez o tu trabajador/a de casos pone límites. Si eso pasa, alguien debe explicarte los límites.\n\nTienes derecho a hablar en privado con tu trabajador/a de casos y con tu abogado/a.\n\n¿Vives en un hogar grupal? El personal no puede escuchar tus llamadas con tu trabajador/a de casos ni con tu abogado/a. Con permiso, te pueden pedir que abras tu correo frente a ellos, para ver que no haya cosas prohibidas.\n\n¿Sientes que algo no está bien? Díselo a tu trabajador/a de casos o a tu abogado/a.",
     },
     keywords: {
       en: ["mail", "letters", "messages", "texts", "privacy", "private", "read my texts", "read my messages", "spy", "snoop", "diary", "journal", "social media"],
@@ -262,7 +262,7 @@ export const QUESTIONS: QAEntry[] = [
     },
     category: "rights",
     ageBands: ["13-15","16-17"],
-    citations: ["A.R.S. §8-529"],
+    citations: ["A.R.S. §8-529", "A.A.C. R21-7-220"],
     relatedIds: ["q-what-are-my-rights","q-phone-taken-away"],
   },
 
@@ -344,8 +344,8 @@ export const QUESTIONS: QAEntry[] = [
       es: "¿Qué es un plan de caso?",
     },
     answer: {
-      en: "A case plan is a written document that explains what the goal is for your situation — like returning home, staying with a relative, or being adopted — and what steps need to happen to get there. It also lists services and support you should be getting. You have the right to know what's in your case plan and to share your own thoughts about what you want.",
-      es: "Un plan de caso es un documento escrito que explica cuál es el objetivo para tu situación — como regresar a casa, quedarte con un familiar o ser adoptado/a — y qué pasos deben ocurrir para llegar ahí. También incluye los servicios y apoyos que deberías estar recibiendo. Tienes derecho a saber qué hay en tu plan de caso.",
+      en: "A case plan is a written plan for your case. It says what the goal is, like going home, living with a relative, or being adopted. It also lists the steps to get there and the help you should be getting.\n\nYou have the right to know what is in your case plan. You can also share what you think and what you want.",
+      es: "Un plan de caso es un plan escrito para tu caso. Dice cuál es la meta, como regresar a casa, vivir con un familiar o ser adoptado/a. También dice los pasos para llegar ahí y la ayuda que debes recibir.\n\nTienes derecho a saber qué hay en tu plan de caso. También puedes decir lo que piensas y lo que quieres.",
     },
     answer1012: {
       en: "A case plan is like a written plan for what's going to happen next. It talks about the goal — like going back home or living with a family member — and what needs to happen to get there. You can ask to hear about it, and you can share what YOU want. Your feelings matter.",
@@ -368,8 +368,8 @@ export const QUESTIONS: QAEntry[] = [
       es: "¿Con qué frecuencia debe visitarme mi trabajador/a de casos?",
     },
     answer: {
-      en: "Your caseworker is supposed to visit you in person at least once a month. Those visits should be private — meaning you can talk to them without your foster parent or caregiver listening in. If your caseworker isn't visiting regularly or you can't talk privately, that's worth bringing up with their supervisor or your attorney.",
-      es: "Tu trabajador/a de casos debe visitarte en persona al menos una vez al mes. Esas visitas deben ser privadas — lo que significa que puedes hablar con ellos sin que tu familia de acogida o cuidador esté escuchando. Si tu trabajador/a no visita regularmente, vale la pena mencionárselo a su supervisor/a o a tu abogado/a.",
+      en: "Your caseworker is supposed to visit you in person at least once a month. You should be able to talk to them alone. That means your foster parent or caregiver is not listening.\n\nAre the visits not happening? Can't talk alone? Tell your lawyer or your caseworker's supervisor (their boss).",
+      es: "Tu trabajador/a de casos debe visitarte en persona al menos una vez al mes. Debes poder hablar a solas con él o ella. Eso quiere decir que tu familia de crianza o la persona que te cuida no está escuchando.\n\n¿No te visita? ¿No pueden hablar a solas? Díselo a tu abogado/a o al supervisor de tu trabajador/a de casos (su jefe).",
     },
     keywords: {
       en: ["visit", "how often", "never see my caseworker", "caseworker never comes", "wont call me back", "doesnt answer", "contact my caseworker", "monthly visit"],
@@ -410,8 +410,8 @@ export const QUESTIONS: QAEntry[] = [
       es: "¿Me pueden mover a otro hogar sin aviso?",
     },
     answer: {
-      en: "Placement changes are supposed to be planned when possible, and you should be told what's happening and why. Emergency moves can happen if there's an immediate safety concern. You have the right to know about placement changes that affect you, and your preferences should be considered. If you're being moved and no one is explaining why, ask your caseworker or attorney directly.",
-      es: "Los cambios de colocación deben planificarse cuando sea posible, y se te debe informar qué está pasando y por qué. Pueden ocurrir mudanzas de emergencia si hay una preocupación de seguridad inmediata. Tienes derecho a saber sobre los cambios de colocación que te afectan.",
+      en: "Moves should be planned ahead when they can be. Someone should tell you what is happening and why. If there is a safety problem right now, you may be moved fast.\n\nYou have the right to know about a move that affects you. What you want should count, too. If you are being moved and no one will tell you why, ask your caseworker or your lawyer.",
+      es: "Las mudanzas se deben planear con tiempo cuando se pueda. Alguien debe decirte qué está pasando y por qué. Si hay un problema de seguridad en ese momento, tal vez te muevan rápido.\n\nTienes derecho a saber de una mudanza que te afecta. Lo que tú quieres también debe contar. Si te van a mover y nadie te dice por qué, pregúntale a tu trabajador/a de casos o a tu abogado/a.",
     },
     answer1012: {
       en: "Usually, someone should tell you before you move to a new home and explain why. Sometimes moves happen quickly if there's a safety problem, but you should still be told what's going on. If nobody is telling you why, ask your caseworker or your lawyer.",
@@ -456,7 +456,7 @@ export const QUESTIONS: QAEntry[] = [
       es: "¿Qué es una audiencia de dependencia?",
     },
     answer: {
-      en: "A dependency hearing is a court meeting where a judge decides whether you need to be in foster care. It usually happens early in your case. The judge will hear from DCS and your family to figure out what's safest for you. You can attend, and your attorney will speak on your behalf. It can feel scary, but it's okay to ask your attorney to explain what's happening before you go.",
+      en: "A dependency hearing is a court meeting where a judge decides whether you need to be in foster care. It usually happens early in your case. The judge will hear from DCS and your family to figure out what's safest for you. You can attend, and your lawyer will speak on your behalf. It can feel scary, but it's okay to ask your lawyer to explain what's happening before you go.",
       es: "Una audiencia de dependencia es una reunión en el tribunal donde un juez decide si necesitas estar en el sistema de cuidado de crianza. Generalmente ocurre al principio de tu caso. El juez escuchará a DCS y a tu familia para determinar qué es más seguro para ti.",
     },
     keywords: {
@@ -475,8 +475,8 @@ export const QUESTIONS: QAEntry[] = [
       es: "¿Qué es una audiencia de permanencia?",
     },
     answer: {
-      en: "A permanency hearing — sometimes called a permanency planning hearing — is a court meeting where the judge decides on the long-term plan for where you'll live and who will care for you. The options are usually reunification (going back home), adoption, legal guardianship, or long-term foster care. You have the right to go to your hearing and speak to the judge, at any age — so say what you want. If the plan is adoption and you are 12 or older, you usually have to agree to it in court. A judge can go ahead without your yes only after a hearing, and only if that is clearly best for you. If you don't want to be adopted, tell your lawyer right away.",
-      es: "Una audiencia de permanencia es una reunión en el tribunal donde el juez decide el plan a largo plazo para dónde vivirás y quién te cuidará. Las opciones suelen ser reunificación (regresar a casa), adopción, tutela legal o cuidado de crianza a largo plazo. Tienes derecho a ir a tu audiencia y hablar con el juez, a cualquier edad — así que di lo que quieres. Si el plan es la adopción y tienes 12 años o más, por lo general tienes que decir que sí en la corte. Un juez puede seguir adelante sin tu sí solo después de una audiencia, y solo si está claro que es lo mejor para ti. Si no quieres que te adopten, díselo a tu abogado/a de inmediato.",
+      en: "A permanency hearing is a court meeting about your long-term plan. The judge decides where you will live and who will care for you. The plan is usually one of these:\n\n• Going back home (also called reunification)\n• Adoption\n• Living with a legal guardian\n• Long-term foster care\n\nYou have the right to go to your hearing and speak to the judge, at any age. So say what you want.\n\nIf the plan is adoption and you are 12 or older, you usually have to agree to it in court. A judge can go ahead without your yes only after a hearing, and only if that is clearly best for you. If you don't want to be adopted, tell your lawyer right away.",
+      es: "Una audiencia de permanencia es una reunión en la corte sobre tu plan a largo plazo. El juez decide dónde vivirás y quién te cuidará. El plan casi siempre es uno de estos:\n\n• Regresar a casa (también se llama reunificación)\n• Adopción\n• Vivir con un tutor legal\n• Cuidado de crianza a largo plazo\n\nTienes derecho a ir a tu audiencia y hablar con el juez, a cualquier edad. Así que di lo que quieres.\n\nSi el plan es la adopción y tienes 12 años o más, por lo general tienes que decir que sí en la corte. Un juez puede seguir adelante sin tu sí solo después de una audiencia, y solo si está claro que es lo mejor para ti. Si no quieres que te adopten, díselo a tu abogado/a de inmediato.",
     },
     keywords: {
       en: ["permanency", "permanent", "hearing", "adoption", "adopted", "guardianship", "where will i live forever", "long term", "permanancy"],
@@ -494,7 +494,7 @@ export const QUESTIONS: QAEntry[] = [
       es: "¿Puedo hablar en mi audiencia?",
     },
     answer: {
-      en: "Yes. You have the right to be heard at your court hearings. You can speak directly to the judge, or your attorney can speak on your behalf — or both. If you're nervous, it helps to write down what you want to say ahead of time and practice it with your attorney. Judges want to know what you think, especially about where you want to live and who you want to be with.",
+      en: "Yes. You have the right to be heard at your court hearings. You can speak directly to the judge, or your lawyer can speak on your behalf — or both. If you're nervous, it helps to write down what you want to say ahead of time and practice it with your lawyer. Judges want to know what you think, especially about where you want to live and who you want to be with.",
       es: "Sí. Tienes derecho a ser escuchado/a en tus audiencias. Puedes hablarle directamente al juez, o tu abogado/a puede hablar en tu nombre — o ambos. Si estás nervioso/a, ayuda escribir lo que quieres decir con anticipación y practicarlo con tu abogado/a.",
     },
     keywords: {
@@ -533,8 +533,8 @@ export const QUESTIONS: QAEntry[] = [
       es: "¿Qué es ICWA y me aplica?",
     },
     answer: {
-      en: "ICWA stands for the Indian Child Welfare Act. It's a federal law that gives extra protections to Native American children in foster care cases. If you're an enrolled member — or are eligible to enroll — in a federally recognized tribe, ICWA may apply to your case. It means your tribe has the right to be notified and involved, and there are stricter rules about where you can be placed. Talk to your attorney if you think ICWA might apply to you.",
-      es: "ICWA son las siglas de la Ley de Bienestar del Niño Indio. Es una ley federal que otorga protecciones adicionales a los niños nativos americanos en casos de cuidado de crianza. Si eres miembro inscrito — o eres elegible para inscribirte — en una tribu reconocida federalmente, ICWA puede aplicarse a tu caso. Quiere decir que tu tribu tiene derecho a que le avisen y a participar, y que hay reglas más estrictas sobre dónde puedes vivir. Habla con tu abogado/a si crees que ICWA puede aplicarse a ti.",
+      en: "ICWA is the Indian Child Welfare Act. It is a federal law. It gives extra protections to Native American children in foster care cases.\n\nICWA may apply to you if you are a member of a federally recognized tribe, or if you could enroll in one. If it does apply, your tribe has the right to be told about your case and to take part in it. There are also stricter rules about where you can live.\n\nThink ICWA might apply to you? Talk to your lawyer.",
+      es: "ICWA es la Ley de Bienestar del Niño Indígena. Es una ley federal. Da protecciones adicionales a los niños nativos americanos en casos de cuidado de crianza.\n\nICWA puede aplicarse a ti si eres miembro de una tribu reconocida por el gobierno federal, o si podrías inscribirte en una. Si se aplica, tu tribu tiene derecho a que le avisen de tu caso y a participar. También hay reglas más estrictas sobre dónde puedes vivir.\n\n¿Crees que ICWA puede aplicarse a ti? Habla con tu abogado/a.",
     },
     keywords: {
       en: ["icwa", "tribe", "tribal", "native", "native american", "im native", "indian", "american indian", "indigenous", "navajo", "dine", "apache", "hopi", "tohono oodham", "reservation", "rez", "my tribe", "enrolled", "icwa law", "ikwa"],
@@ -644,16 +644,16 @@ export const QUESTIONS: QAEntry[] = [
   {
     id: "q-what-does-attorney-do",
     question: {
-      en: "What does my attorney do?",
+      en: "What does my lawyer do?",
       es: "¿Qué hace mi abogado/a?",
     },
     answer: {
-      en: "Your attorney — sometimes called your lawyer or your counsel — is there to represent what you want. Not what your parents want. Not what DCS wants. What YOU want. They speak for you in court, help you understand what's happening in your case, and can push back on decisions you disagree with. If you don't know who your attorney is, ask your caseworker right away.",
+      en: "Your lawyer — sometimes called your attorney or your counsel — is there to represent what you want. Not what your parents want. Not what DCS wants. What YOU want. They speak for you in court, help you understand what's happening in your case, and can push back on decisions you disagree with. If you don't know who your lawyer is, ask your caseworker right away.",
       es: "Tu abogado/a está ahí para representar lo que tú quieres. No lo que quieren tus padres. No lo que quiere DCS. Lo que TÚ quieres. Habla por ti en el tribunal, te ayuda a entender lo que está pasando en tu caso y puede cuestionar decisiones con las que no estás de acuerdo.",
     },
     answer1012: {
-      en: "Your attorney is YOUR lawyer. Their job is to listen to what YOU want and tell the judge. They're not there for your parents or for DCS — they're there for you. They can help you understand what's happening and speak up for you. If you don't know who your lawyer is, ask your caseworker.",
-      es: "Tu abogado/a es TU abogado/a. Su trabajo es escuchar lo que TÚ quieres y decirle al juez. No están ahí para tus padres ni para DCS — están ahí para ti. Pueden ayudarte a entender lo que está pasando y hablar por ti. Si no sabes quién es tu abogado/a, pregúntale a tu trabajador/a de casos.",
+      en: "Your lawyer (also called your attorney) works for YOU. Their job is to listen to what YOU want and tell the judge. They're not there for your parents or for DCS — they're there for you. They can help you understand what's happening and speak up for you. If you don't know who your lawyer is, ask your caseworker.",
+      es: "Tu abogado/a trabaja para TI. Su trabajo es escuchar lo que TÚ quieres y decirle al juez. No están ahí para tus padres ni para DCS — están ahí para ti. Pueden ayudarte a entender lo que está pasando y hablar por ti. Si no sabes quién es tu abogado/a, pregúntale a tu trabajador/a de casos.",
     },
     keywords: {
       en: ["attorney", "lawyer", "my lawyer", "what does my lawyer do", "who is my lawyer", "talk to my lawyer", "legal", "laywer", "lawer"],
@@ -791,8 +791,8 @@ export const QUESTIONS: QAEntry[] = [
       es: "¿Cuáles son mis opciones de vivienda cuando cumpla 18?",
     },
     answer: {
-      en: "You have more options than you might think. If you stay in Extended Foster Care (EFC), you still get help with housing. If you're moving out, options include: transitional living programs (short-term housing with support), your own place with help paying rent, staying with a former foster family, or college dorms if you're going to school. Open Find Resources and pick housing to see programs for young adults with phone numbers we have checked. You don't have to figure this out alone — ask your caseworker to start planning at least 6 months before you turn 18.",
-      es: "Tienes más opciones de las que crees. Si te quedas en el Cuidado de Crianza Extendido (EFC), sigues recibiendo ayuda con vivienda. Si vas a salir, las opciones incluyen: programas de vivienda transitoria (vivienda por poco tiempo con apoyo), tu propio lugar con ayuda para pagar la renta, quedarte con una familia de crianza anterior, o dormitorios universitarios si vas a estudiar. Abre Encuentra Recursos y elige vivienda para ver programas para adultos jóvenes con teléfonos que hemos revisado. No tienes que resolver esto solo/a — pídele a tu trabajador/a de casos empezar a planear por lo menos 6 meses antes de cumplir 18.",
+      en: "You have more choices than you might think. If you stay in Extended Foster Care (EFC), you still get help with housing. If you are moving out, you could:\n\n• Live in a transitional living program (housing for a short time, with support)\n• Get your own place, with help paying rent\n• Stay with a former foster family\n• Live in a college dorm, if you are going to school\n\nTo see programs for young adults, open Find Resources and pick housing. We have checked the phone numbers there.\n\nYou don't have to figure this out alone. Ask your caseworker to start planning at least 6 months before you turn 18.",
+      es: "Tienes más opciones de las que crees. Si te quedas en el Cuidado de Crianza Extendido (EFC), sigues recibiendo ayuda con vivienda. Si vas a salir, podrías:\n\n• Vivir en un programa de vivienda transitoria (vivienda por poco tiempo, con apoyo)\n• Tener tu propio lugar, con ayuda para pagar la renta\n• Quedarte con una familia de crianza anterior\n• Vivir en un dormitorio de la universidad, si vas a estudiar\n\nPara ver programas para adultos jóvenes, abre Encuentra Recursos y elige vivienda. Hemos revisado los teléfonos que hay ahí.\n\nNo tienes que resolver esto solo/a. Pídele a tu trabajador/a de casos empezar a planear por lo menos 6 meses antes de cumplir 18.",
     },
     keywords: {
       en: ["housing", "place to live", "where will i live", "apartment", "rent", "aging out", "age out", "turn 18", "move out", "live on my own", "roommate"],
@@ -810,8 +810,8 @@ export const QUESTIONS: QAEntry[] = [
       es: "¿Qué es la vivienda transitoria?",
     },
     answer: {
-      en: "Transitional housing is a short-term supported place to live — usually for young adults ages 18 to 24 — while you're getting on your feet. It's not permanent, but it gives you a safe place to stay and usually includes support like job training, life skills classes, and help finding your own apartment. To find one, open Find Resources and pick housing, or ask your caseworker.",
-      es: "La vivienda transitoria es un lugar de vida temporal con apoyo — generalmente para adultos jóvenes de 18 a 24 años — mientras te estabilizas. No es permanente, pero te da un lugar seguro para vivir y generalmente incluye apoyo como capacitación laboral, clases de habilidades para la vida y ayuda para encontrar tu propio apartamento. Para encontrar uno, abre Encuentra Recursos y elige vivienda, o pregúntale a tu trabajador/a de casos.",
+      en: "Transitional housing is a safe place to live for a short time while you get on your feet. It is usually for young adults ages 18 to 24. It is not forever. Most places also give you support, like job training, life skills classes, and help finding your own apartment.\n\nTo find one, open Find Resources and pick housing. You can also ask your caseworker.",
+      es: "La vivienda transitoria es un lugar seguro donde vivir por poco tiempo mientras te estabilizas. Por lo general es para adultos jóvenes de 18 a 24 años. No es para siempre. La mayoría de los lugares también te dan apoyo, como capacitación para un trabajo, clases de habilidades para la vida y ayuda para encontrar tu propio apartamento.\n\nPara encontrar uno, abre Encuentra Recursos y elige vivienda. También puedes preguntarle a tu trabajador/a de casos.",
     },
     keywords: {
       en: ["transitional housing", "transitional living", "tlp", "supported housing", "housing program", "independent living program"],
@@ -848,8 +848,8 @@ export const QUESTIONS: QAEntry[] = [
       es: "¿Puedo quedarme con mi familia de acogida anterior?",
     },
     answer: {
-      en: "Yes — if your former foster family agrees and it's a safe situation, staying with them is a real option. You can reach back out to them directly. If you need help reconnecting with a former family through DCS, your caseworker can assist with that. Many foster alumni find that former foster families are willing to offer a room, a meal, or ongoing support even after care officially ends.",
-      es: "Sí — si tu familia de acogida anterior está de acuerdo y es una situación segura, quedarte con ellos es una opción real. Puedes contactarlos directamente. Muchos jóvenes que salieron del sistema de cuidado de crianza encuentran que sus antiguas familias están dispuestas a ofrecer un cuarto, una comida o apoyo continuo.",
+      en: "Yes, if they agree and it is safe. You can reach out to them yourself. If you need help getting back in touch, ask your caseworker.\n\nMany young people find that their old foster family still wants to help. They may offer a room, a meal, or support, even after you leave care.",
+      es: "Sí, si ellos están de acuerdo y es seguro. Tú puedes comunicarte con ellos. Si necesitas ayuda para volver a tener contacto, pregúntale a tu trabajador/a de casos.\n\nMuchos jóvenes ven que su antigua familia de crianza todavía quiere ayudar. Tal vez te ofrezcan un cuarto, una comida o apoyo, aun después de que salgas del cuidado.",
     },
     keywords: {
       en: ["former foster family", "foster family", "stay with my foster parents", "stay after 18", "keep living with", "foster mom", "foster dad", "stay where i am"],
@@ -869,8 +869,8 @@ export const QUESTIONS: QAEntry[] = [
       es: "¿Tengo que salir del cuidado de crianza cuando cumpla 18?",
     },
     answer: {
-      en: "No — you don't have to leave at 18. Arizona has a program called Extended Foster Care (EFC) that lets you stay in care until you turn 21. You can keep help with housing, health coverage, and other supports. You need to do at least one of these: go to school, work at least 80 hours a month, or be in a program that helps you get a job or fixes something that keeps you from working. A health reason that keeps you from school or work counts too.\n\nTalk to your caseworker about signing up before you turn 18, so there is no gap. Already 18? You can still sign up any time before you turn 21.",
-      es: "No — no tienes que irte a los 18. Arizona tiene un programa llamado Cuidado de Crianza Extendido (EFC) que te permite quedarte hasta que cumplas 21. Puedes seguir recibiendo ayuda con vivienda, seguro médico y otros apoyos. Tienes que hacer por lo menos una de estas cosas: ir a la escuela, trabajar por lo menos 80 horas al mes, o estar en un programa que te ayude a conseguir trabajo o a resolver algo que no te deja trabajar. También cuenta una razón de salud que no te deje estudiar o trabajar.\n\nHabla con tu trabajador/a de casos para inscribirte antes de cumplir 18, para que no te quedes sin ayuda. ¿Ya tienes 18? Todavía puedes inscribirte en cualquier momento antes de cumplir 21.",
+      en: "No — you don't have to leave at 18. Arizona has a program called Extended Foster Care (EFC) that lets you stay in care until you turn 21. You can keep help with housing, health coverage, and other supports. You need at least one of these:\n\n• Go to school\n• Work at least 80 hours a month\n• Be in a program that helps you get a job, or that fixes something that keeps you from working\n• Have a health reason that keeps you from school or work\n\nTalk to your caseworker about signing up before you turn 18, so there is no gap. Already 18? You can still sign up any time before you turn 21.",
+      es: "No — no tienes que irte a los 18. Arizona tiene un programa llamado Cuidado de Crianza Extendido (EFC) que te permite quedarte hasta que cumplas 21. Puedes seguir recibiendo ayuda con vivienda, seguro médico y otros apoyos. Necesitas por lo menos una de estas cosas:\n\n• Ir a la escuela\n• Trabajar por lo menos 80 horas al mes\n• Estar en un programa que te ayude a conseguir trabajo, o a resolver algo que no te deja trabajar\n• Tener una razón de salud que no te deje estudiar o trabajar\n\nHabla con tu trabajador/a de casos para inscribirte antes de cumplir 18, para que no te quedes sin ayuda. ¿Ya tienes 18? Todavía puedes inscribirte en cualquier momento antes de cumplir 21.",
     },
     keywords: {
       en: ["turn 18", "turning 18", "18", "aging out", "age out", "kicked out at 18", "leave foster care", "do i have to leave", "what happens when i turn 18", "birthday"],
@@ -888,8 +888,8 @@ export const QUESTIONS: QAEntry[] = [
       es: "¿Qué es el Cuidado de Crianza Extendido (EFC)?",
     },
     answer: {
-      en: "Extended Foster Care — often called EFC — lets you choose to stay in foster care after 18, until you turn 21. While you're in EFC, you get help with housing, health coverage, a caseworker, and life skills. You sign an agreement with DCS, and you do at least one of these: go to school, work at least 80 hours a month, or be in a program that helps you get a job or fixes something that keeps you from working. A health reason that keeps you from school or work counts too. EFC is one of the most helpful things you can use — don't give it up without a plan.",
-      es: "El Cuidado de Crianza Extendido — conocido como EFC — te permite elegir quedarte en cuidado de crianza después de los 18, hasta que cumplas 21. Mientras estás en EFC, recibes ayuda con vivienda, seguro médico, un/a trabajador/a de casos y habilidades para la vida. Firmas un acuerdo con DCS, y haces por lo menos una de estas cosas: ir a la escuela, trabajar por lo menos 80 horas al mes, o estar en un programa que te ayude a conseguir trabajo o a resolver algo que no te deja trabajar. También cuenta una razón de salud que no te deje estudiar o trabajar. EFC es una de las ayudas más útiles que puedes usar — no la dejes sin tener un plan.",
+      en: "Extended Foster Care — often called EFC — lets you choose to stay in foster care after 18, until you turn 21. While you're in EFC, you get help with housing, health coverage, a caseworker, and life skills. You sign an agreement with the Department of Child Safety (DCS). You also need at least one of these:\n\n• Go to school\n• Work at least 80 hours a month\n• Be in a program that helps you get a job, or that fixes something that keeps you from working\n• Have a health reason that keeps you from school or work\n\nEFC is one of the most helpful things you can use — don't give it up without a plan.",
+      es: "El Cuidado de Crianza Extendido — conocido como EFC — te permite elegir quedarte en cuidado de crianza después de los 18, hasta que cumplas 21. Mientras estás en EFC, recibes ayuda con vivienda, seguro médico, un/a trabajador/a de casos y habilidades para la vida. Firmas un acuerdo con el Departamento de Seguridad Infantil (DCS). También necesitas por lo menos una de estas cosas:\n\n• Ir a la escuela\n• Trabajar por lo menos 80 horas al mes\n• Estar en un programa que te ayude a conseguir trabajo, o a resolver algo que no te deja trabajar\n• Tener una razón de salud que no te deje estudiar o trabajar\n\nEFC es una de las ayudas más útiles que puedes usar — no la dejes sin tener un plan.",
     },
     keywords: {
       en: ["efc", "extended foster care", "stay in foster care", "stay until 21", "after 18", "extended care", "voluntary"],
@@ -926,8 +926,8 @@ export const QUESTIONS: QAEntry[] = [
       es: "Salí del cuidado de crianza. ¿Puedo regresar?",
     },
     answer: {
-      en: "Yes, you can ask. If you were in foster care in Arizona when you turned 18, the law gives you the right to come back into Extended Foster Care any time before you turn 21. Leaving was not a mistake you have to live with.\n\nTo come back, you sign an agreement with DCS and do one of these: go to school, work at least 80 hours a month, be in a program that helps you get a job or fixes something that keeps you from working, or have a health reason you can't.\n\nWhat to do now: call your old caseworker or your lawyer and say, \"I want to come back to Extended Foster Care.\" No number for them? Call 2-1-1 and ask how to reach the DCS Young Adult Program. Need a place to sleep tonight? Open Find Resources and look under housing.",
-      es: "Sí, puedes pedirlo. Si estabas en cuidado de crianza en Arizona cuando cumpliste 18, la ley te da el derecho de regresar al Cuidado de Crianza Extendido en cualquier momento antes de cumplir 21. Haber salido no es un error con el que tengas que cargar.\n\nPara regresar, firmas un acuerdo con DCS y haces una de estas cosas: ir a la escuela, trabajar por lo menos 80 horas al mes, estar en un programa que te ayude a conseguir trabajo o a resolver algo que no te deja trabajar, o tener una razón de salud por la que no puedes.\n\nQué hacer ahora: llama a tu antiguo/a trabajador/a de casos o a tu abogado/a y di: \"Quiero regresar al Cuidado de Crianza Extendido.\" ¿No tienes su número? Llama al 2-1-1 y pregunta cómo comunicarte con el Programa para Adultos Jóvenes de DCS. ¿Necesitas dónde dormir hoy? Abre Encuentra Recursos y busca en vivienda.",
+      en: "Yes, you can ask. If you were in foster care in Arizona when you turned 18, the law gives you the right to come back into Extended Foster Care any time before you turn 21. Leaving was not a mistake you have to live with.\n\nTo come back, you sign an agreement with the Department of Child Safety (DCS). You also need at least one of these:\n\n• Go to school\n• Work at least 80 hours a month\n• Be in a program that helps you get a job, or that fixes something that keeps you from working\n• Have a health reason that keeps you from school or work\n\nWhat to do now: call your old caseworker or your lawyer and say, \"I want to come back to Extended Foster Care.\" No number for them? Call 2-1-1 and ask how to reach the DCS Young Adult Program. Need a place to sleep tonight? Open Find Resources and look under housing.",
+      es: "Sí, puedes pedirlo. Si estabas en cuidado de crianza en Arizona cuando cumpliste 18, la ley te da el derecho de regresar al Cuidado de Crianza Extendido en cualquier momento antes de cumplir 21. Haber salido no es un error con el que tengas que cargar.\n\nPara regresar, firmas un acuerdo con el Departamento de Seguridad Infantil (DCS). También necesitas por lo menos una de estas cosas:\n\n• Ir a la escuela\n• Trabajar por lo menos 80 horas al mes\n• Estar en un programa que te ayude a conseguir trabajo, o a resolver algo que no te deja trabajar\n• Tener una razón de salud que no te deje estudiar o trabajar\n\nQué hacer ahora: llama a tu antiguo/a trabajador/a de casos o a tu abogado/a y di: \"Quiero regresar al Cuidado de Crianza Extendido.\" ¿No tienes su número? Llama al 2-1-1 y pregunta cómo comunicarte con el Programa para Adultos Jóvenes de DCS. ¿Necesitas dónde dormir hoy? Abre Encuentra Recursos y busca en vivienda.",
     },
     keywords: {
       en: ["come back", "come back to foster care", "go back", "return", "return to care", "reenter", "re-enter", "re-entry", "left foster care", "left care", "aged out", "already left", "i left", "can i come back", "get back in", "changed my mind", "no caseworker"],
@@ -985,8 +985,8 @@ export const QUESTIONS: QAEntry[] = [
       es: "¿Qué es la cobertura de salud YATI y califico?",
     },
     answer: {
-      en: "YATI stands for Young Adults Transitional Insurance. It's a free full Medicaid health plan through AHCCCS for Arizona young adults who were in foster care at age 18. It covers doctor visits, dental, vision, mental health care, and prescriptions — at no cost to you — until age 26. To check eligibility or enroll, call AHCCCS at (602) 417-4000 or visit azahcccs.gov.",
-      es: "YATI son las siglas de Seguro de Transición para Adultos Jóvenes. Es un plan de salud Medicaid completo y gratuito a través de AHCCCS para jóvenes adultos de Arizona que estaban en cuidado de crianza a los 18 años. Cubre visitas médicas, dental, visión, salud mental y medicamentos — sin costo para ti — hasta los 26 años.",
+      en: "YATI stands for Young Adult Transitional Insurance. It is a free, full health plan for Arizona young adults who were in foster care when they turned 18. It comes from AHCCCS, which is Arizona's Medicaid program (health insurance from the state).\n\nYATI covers doctor visits, dental, vision, mental health care, and prescriptions. You pay nothing. You can have it until you turn 26.\n\nTo see if you can get it or to sign up, call AHCCCS at (602) 417-4000 or go to azahcccs.gov.",
+      es: "YATI es el Seguro de Transición para Adultos Jóvenes (Young Adult Transitional Insurance). Es un plan de salud completo y gratis para adultos jóvenes de Arizona que estaban en cuidado de crianza cuando cumplieron 18. Viene de AHCCCS, que es el programa de Medicaid de Arizona (seguro médico del estado).\n\nYATI cubre visitas al doctor, dentista, vista, salud mental y medicinas con receta. Tú no pagas nada. Lo puedes tener hasta que cumplas 26.\n\nPara saber si puedes recibirlo o para inscribirte, llama a AHCCCS al (602) 417-4000 o entra a azahcccs.gov.",
     },
     keywords: {
       en: ["yati", "ahcccs", "medicaid", "health insurance", "insurance", "doctor", "health care", "medical", "dentist", "therapy", "counseling", "medicine", "prescriptions", "sick", "acccs"],
@@ -1059,12 +1059,12 @@ export const QUESTIONS: QAEntry[] = [
   {
     id: "q-asu-foster-youth",
     question: {
-      en: "What is the ASU Foster Youth Success Initiative?",
-      es: "¿Qué es la Iniciativa de Éxito para Jóvenes de Cuidado de Crianza de ASU?",
+      en: "What help does Arizona State University (ASU) offer?",
+      es: "¿Qué ayuda ofrece la Universidad Estatal de Arizona (ASU)?",
     },
     answer: {
-      en: "Arizona State University's Foster Youth Success Initiative gives foster alumni free tuition (through the tuition waiver), priority on-campus housing, a dedicated advisor, and peer support. If you're interested in ASU, reach out to the program before you apply — they can walk you through everything. Visit fosteryouth.asu.edu or call ASU's financial aid office to get started.",
-      es: "La Iniciativa de Éxito para Jóvenes de Cuidado de Crianza de la Universidad Estatal de Arizona ofrece a los exfosterianos matrícula gratuita, prioridad en vivienda en el campus, un asesor dedicado y apoyo entre compañeros. Visita fosteryouth.asu.edu para comenzar.",
+      en: "Arizona State University (ASU) has a program called Bridging Success. It is for students who were in foster care. The team can help you apply, find money for school, and get a head start before classes begin. They keep helping you until you finish your degree.\n\nYou may also be able to use the Arizona tuition waiver at ASU. It can cover what you still owe for classes after your other aid. You must be under 23. It does not pay for housing, meals, or books.\n\nThinking about ASU? Talk to the team before you apply. Go to fosteryouth.asu.edu to reach them.",
+      es: "La Universidad Estatal de Arizona (ASU) tiene un programa que se llama Bridging Success. Es para estudiantes que estuvieron en cuidado de crianza. El equipo te puede ayudar a solicitar, a encontrar dinero para estudiar y a empezar con ventaja antes de las clases. Te siguen ayudando hasta que termines tu carrera.\n\nTal vez también puedas usar la exención de matrícula de Arizona en ASU. Puede cubrir lo que todavía debes por las clases después de tus otras ayudas. Tienes que tener menos de 23 años. No paga vivienda, comidas ni libros.\n\n¿Piensas en ASU? Habla con el equipo antes de solicitar. Entra a fosteryouth.asu.edu para comunicarte con ellos.",
     },
     keywords: {
       en: ["asu", "arizona state", "arizona state university", "bridging success", "college support", "campus help", "sun devils"],
@@ -1101,8 +1101,8 @@ export const QUESTIONS: QAEntry[] = [
       es: "¿Qué ayuda ofrece la Universidad del Norte de Arizona?",
     },
     answer: {
-      en: "NAU participates in the Arizona Foster Care Tuition Waiver and has support services for foster alumni through their financial aid and student support offices. If you're interested in NAU, contact their financial aid office at nau.edu/financial-aid and ask specifically about foster youth support. They can help you stack the tuition waiver with the ETV and any other aid you qualify for.",
-      es: "NAU participa en la exención de matrícula para jóvenes de cuidado de crianza y tiene servicios de apoyo para exfosterianos a través de sus oficinas de ayuda financiera. Si te interesa NAU, contacta su oficina de ayuda financiera en nau.edu/financial-aid y pregunta específicamente sobre el apoyo para jóvenes del sistema de cuidado de crianza.",
+      en: "Northern Arizona University (NAU) is a public school, so you may be able to use the Arizona tuition waiver there. A waiver means the school does not charge you tuition (the cost of classes).\n\nNAU also has support for students who were in foster care. You can find it through the financial aid and student support offices.\n\nThinking about NAU? Go to nau.edu/financial-aid and ask about help for foster youth. Ask how to use the tuition waiver along with the Education and Training Voucher (money for college or job training) and any other aid you can get.",
+      es: "La Universidad del Norte de Arizona (NAU) es una escuela pública, así que tal vez puedas usar ahí la exención de matrícula de Arizona. Una exención quiere decir que la escuela no te cobra la matrícula (el costo de las clases).\n\nNAU también tiene apoyo para estudiantes que estuvieron en cuidado de crianza. Lo encuentras en las oficinas de ayuda financiera y de apoyo estudiantil.\n\n¿Piensas en NAU? Entra a nau.edu/financial-aid y pregunta por la ayuda para jóvenes de cuidado de crianza. Pregunta cómo usar la exención junto con el Bono de Educación y Capacitación (dinero para la universidad o para capacitarte para un trabajo) y otras ayudas que puedas recibir.",
     },
     keywords: {
       en: ["nau", "northern arizona university", "flagstaff", "blavin scholars", "college support", "lumberjacks"],
