@@ -17,9 +17,9 @@
         "hooks": [
           {
             "type": "command",
-            "command": "node .claude/hooks/typecheck-web.js",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/typecheck-web.js\"",
             "shell": "bash",
-            "async": true,
+            "asyncRewake": true,
             "timeout": 60,
             "statusMessage": "Typechecking web/..."
           }
