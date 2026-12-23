@@ -40,8 +40,8 @@ export const IMPORTANT_DOCS: readonly ImportantDoc[] = [
     id: "ssn-card",
     label: "Social Security card",
     label_es: "Tarjeta de Seguro Social",
-    why: "Needed for jobs, benefits, and your state ID. Your number may already be in your DCS file.",
-    why_es: "Necesaria para empleos, beneficios y tu identificación estatal. Tu número puede estar ya en tu expediente de DCS.",
+    why: "Needed for jobs and benefits. For a state ID, you only need the number. It may already be in your DCS file.",
+    why_es: "Necesaria para empleos y beneficios. Para una identificación estatal, solo necesitas el número. Puede estar ya en tu expediente de DCS.",
     steps: [
       "Ask your caseworker for your card and your number. If you are 14 or older and in DCS custody, ask for the card in writing. DCS must give it to you within 120 days (A.R.S. §8-514.06).",
       "To get a physical replacement card, go to ssa.gov or call 1-800-772-1213.",
