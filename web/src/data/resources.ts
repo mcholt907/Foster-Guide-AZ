@@ -471,7 +471,7 @@ export const RESOURCES = [
     url: "https://azdot.gov/mvd/contact-mvd",
     description: "Get an Arizona ID card or driver license from the Motor Vehicle Division (MVD). Questions about what papers to bring? Call 602-255-0072 or use the live chat on the website.",
     description_es: "Consigue una tarjeta de identificación o licencia de conducir de Arizona en la División de Vehículos Motorizados (MVD). ¿Preguntas sobre qué papeles llevar? Llama al 602-255-0072 o usa el chat en vivo del sitio web.",
-    lastVerified: "2026-11-10",
+    lastVerified: "2026-12-23",
   },
 ] as const;
 

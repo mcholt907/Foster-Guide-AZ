@@ -731,8 +731,8 @@ export const QUESTIONS: QAEntry[] = [
       es: "¿Cómo obtengo una identificación estatal o licencia de conducir?",
     },
     answer: {
-      en: "Your caseworker should help you get a state ID before you leave care — it's one of their responsibilities. To get an Arizona ID, you'll need your birth certificate and Social Security card. DCS is supposed to cover the cost. If you're working toward a driver's license, you'll also need proof of address. Ask your caseworker to start this process — don't wait until the last minute.",
-      es: "Tu trabajador/a de casos debe ayudarte a obtener una identificación estatal antes de que salgas del sistema — es una de sus responsabilidades. Para obtener una identificación de Arizona, necesitarás tu acta de nacimiento y tu tarjeta de Seguro Social. DCS debe cubrir el costo.",
+      en: "Your caseworker should help you get a state ID before you leave care. It is part of their job. Ask them to start now. Don't wait until the last minute.\n\nThe Motor Vehicle Division (MVD) asks for:\n\n• One paper that shows who you are, like your birth certificate. It must be the original or a certified copy. A US passport, a Tribal ID card with your photo, or a green card that has not expired can work too.\n• Your Social Security number. You write it on the form.\n• Two papers that show your name and the street address where you live. They must come from two different places, like a bank and a utility company. A letter DCS mailed to you should count as one, but call MVD first to be sure: (602) 255-0072.\n\nIf you are under 18 and in DCS custody, the ID card is free. It is the law (A.R.S. §28-3165). If you are 18 or older, ask your caseworker who pays. The free card does not cover a driver's license, and you have to pass tests to get a license.",
+      es: "Tu trabajador/a de casos debe ayudarte a conseguir una identificación estatal antes de que salgas del cuidado. Es parte de su trabajo. Pídele que empiece ahora. No esperes hasta el último momento.\n\nLa División de Vehículos Motorizados (MVD) pide:\n\n• Un papel que muestre quién eres, como tu acta de nacimiento. Debe ser la original o una copia certificada. También puede servir un pasaporte de Estados Unidos, una identificación tribal con tu foto o una tarjeta de residente (green card) que no esté vencida.\n• Tu número de Seguro Social. Lo escribes en el formulario.\n• Dos papeles que muestren tu nombre y la dirección de la calle donde vives. Deben venir de dos lugares diferentes, como un banco y una compañía de luz o agua. Una carta que DCS te mandó por correo debería contar como uno, pero llama primero a MVD para estar seguro/a: (602) 255-0072.\n\nSi tienes menos de 18 años y estás bajo la custodia de DCS, la tarjeta de identificación es gratis. Es la ley (A.R.S. §28-3165). Si tienes 18 años o más, pregúntale a tu trabajador/a de casos quién paga. La tarjeta gratis no incluye la licencia de conducir, y para la licencia tienes que pasar exámenes.",
     },
     keywords: {
       en: ["id", "state id", "id card", "drivers license", "driver license", "license", "permit", "learners permit", "dmv", "mvd", "driving", "learn to drive", "licence"],
@@ -740,6 +740,7 @@ export const QUESTIONS: QAEntry[] = [
     },
     category: "documents",
     ageBands: ["16-17","18-21"],
+    citations: ["A.R.S. §28-3165"],
     relatedIds: ["q-get-birth-certificate","q-what-docs-should-i-have"],
   },
 
