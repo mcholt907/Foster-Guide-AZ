@@ -165,8 +165,8 @@ export const LEFT_CARE_STEPS: LeftCareStep[] = [
     id: "papers",
     title: { en: "Your documents", es: "Tus documentos" },
     body: {
-      en: "You can order your own birth certificate, Social Security card and state ID. Some have a fee when you order them yourself. Start with the birth certificate — you need it for the others.",
-      es: "Puedes pedir tu propia acta de nacimiento, tarjeta de Seguro Social e identificación estatal. Algunas tienen un costo cuando las pides tú. Empieza con el acta de nacimiento — la necesitas para las demás.",
+      en: "You can order your own birth certificate, Social Security card and state ID. Some have a fee when you order them yourself. Start with the birth certificate. You can use it to get your state ID.",
+      es: "Puedes pedir tu propia acta de nacimiento, tarjeta de Seguro Social e identificación estatal. Algunas tienen un costo cuando las pides tú. Empieza con el acta de nacimiento. Te sirve para sacar tu identificación estatal.",
     },
     answerId: "q-get-birth-certificate",
   },

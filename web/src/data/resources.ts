@@ -445,7 +445,7 @@ export const RESOURCES = [
     url: "https://arizonaatwork.com/locations",
     description: "Free help finding a job, writing a resume, and getting job training. There are offices all over Arizona. Use the website to find the one closest to you and its phone number.",
     description_es: "Ayuda gratis para buscar trabajo, escribir tu currículum y recibir capacitación. Hay oficinas en todo Arizona. Usa el sitio web para encontrar la más cercana y su número de teléfono.",
-    lastVerified: "2026-11-10",
+    lastVerified: "2026-12-23",
   },
   {
     id: "vital-records",
